@@ -4,7 +4,7 @@
 > Food waste is a global problem, causing environmental harm and food insecurity. FoodMAX-WASTEMIN is a digital platform that connects food donors with those in need. It enables easy food sharing through web and mobile technologies. Key features include personalized recommendations, real-time notifications, safety guidelines, a rewards system, and volunteer opportunities. Machine learning ensures efficient matches and predictive analytics helps reduce food waste. This project is committed to sustainability, food security, and a better world.
 ## Project Details
 > CENG 407 Project Work Plan provides an outline of the project's schedule, milestones, and tasks.
-* [CENG 407 Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/files/13197850/Work_Plan.xlsx)
+* [CENG 407 Project Work Plan](https://docs.google.com/spreadsheets/d/1rosZ61W6igyRcvsM3OPMBqnhW3woy6g3/edit?usp=sharing&ouid=112322989507219376711&rtpof=true&sd=true)
 
 > The Literature Review (LR) summarizes existing research and information related to food waste and donation, providing context for the project.
 * [CENG 407 Literature Review (LR)]()
