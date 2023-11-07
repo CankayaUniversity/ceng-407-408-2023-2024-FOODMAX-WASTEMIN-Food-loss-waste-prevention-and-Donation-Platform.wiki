@@ -1,0 +1,1 @@
+> The Literature Review (LR) summarizes existing research and information related to food waste and donation, providing context for the project.
