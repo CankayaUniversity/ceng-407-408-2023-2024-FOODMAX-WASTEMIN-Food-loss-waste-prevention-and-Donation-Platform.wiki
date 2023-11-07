@@ -25,11 +25,13 @@
 * [CENG 407 Project Presentation]()
 
 ## Collaborators
-* [Elif Duygu Demircioğlu](https://github.com/elifedd)
-* [Zeynep Dilaver](https://github.com/zynpdlvr)
-* [Feyza Aydoğan](https://github.com/FeyzaAy)
-* [Berkin Yılmaz](https://github.com/berkinyilmaz)
-* [Elif Nur Şentürk](https://github.com/elfnursenturk)
+| Name & Surname | GitHub Link |
+| :---      | :---:    |
+| Elif Duygu Demircioğlu | [Link](https://github.com/elifedd)|
+| Zeynep Dilaver | [Link](https://github.com/zynpdlvr) |
+| Feyza Aydoğan | [Link](https://github.com/FeyzaAy) |
+| Berkin Yılmaz | [Link](https://github.com/berkinyilmaz) |
+| Elif Nur Şentürk | [Link](https://github.com/elfnursenturk) |
 
 ## Advisor
 * Gül Tokdemir
