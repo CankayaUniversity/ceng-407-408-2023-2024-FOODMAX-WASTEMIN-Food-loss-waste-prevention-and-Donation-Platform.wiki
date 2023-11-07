@@ -7,7 +7,7 @@
 * [CENG 407 Project Work Plan](https://docs.google.com/spreadsheets/d/1rosZ61W6igyRcvsM3OPMBqnhW3woy6g3/edit?usp=sharing&ouid=112322989507219376711&rtpof=true&sd=true)
 
 > The Literature Review (LR) summarizes existing research and information related to food waste and donation, providing context for the project.
-* [CENG 407 Literature Review (LR)]()
+* [CENG 407 Literature Review (LR)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/wiki/Literature-Review-(LR))
 
 > The Software Requirement Specification (SRS) outlines the specific requirements and functionalities of the FOODMAX-WASTEMIN platform.
 * [CENG 407 Software Requirement Specification (SRS)]()
