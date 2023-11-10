@@ -171,7 +171,7 @@ Nosh, the food waste app, connects surplus food providers with those in need, pr
 
 ## 5. Conclusion
 
-## 6.References
+## 6. References
 * [1] Luca Fraccascia, Alberto Nastasi, Mobile apps against food waste: Are consumers -willing to use them? A survey research on Italian consumers, Resources, Conservation & Recycling Advances, Volume 18, 2023, 200150, ISSN 2667-3789
 * [2] Machine learning. (2023, November 6). In Wikipedia. https://en.wikipedia.org/wiki/Machine_learning
 * [3] What is Web Programming. (n.d.). In The Power MBA. https://www.thepowermba.com/en/blog/what-is-web-programming
