@@ -1,9 +1,11 @@
 ## Abstract
 
-[EN]
+**[EN]**
+
 Food waste is a global crisis with far-reaching economic, environmental, and social consequences. Approximately one-third of worldwide food is wasted, resulting in substantial resource loss, environmental degradation, and food insecurity. Emerging as a response to this critical issue, the FOODFULL-WASTELESS platform utilizes mobile and web technologies to bridge the gap between food donors and recipients, facilitating the redistribution of surplus food to those in need. This comprehensive system employs machine learning, predictive analytics, and AI-driven insights to personalize food donations and reduce waste. This literature review explores the scope and consequences of food waste, introduces the FOODFULL-WASTELESS platform, and delves into its potential to address the complex challenges of food waste management.
 
-[TR]
+**[TR]**
+
 Gıda israfı, küresel bir kriz olup, ciddi ekonomik, çevresel ve sosyal sonuçlara yol açmaktadır. Dünya genelinde üretilen gıdanın yaklaşık üçte biri israf edilmektedir, bu da büyük kaynak kaybına, çevresel bozulmaya ve gıda güvensizliğine neden olmaktadır. Bu kritik soruna bir yanıt olarak ortaya çıkan FOODFULL-WASTELESS platformu, fazla gıda bağışçıları ile alıcılar arasındaki boşluğu kapatmak için mobil ve web teknolojilerini kullanarak, fazla gıdanın ihtiyaç sahiplerine yeniden dağıtılmasını kolaylaştırmaktadır. Bu kapsamlı sistem, makine öğrenimi, tahminsel analitikler ve yapay zeka destekli görüşler kullanarak gıda bağışlarını kişiselleştirmeyi ve israfı azaltmayı amaçlamaktadır. Bu literatür incelemesi, gıda israfının kapsamını ve sonuçlarını araştırırken, FOODFULL-WASTELESS platformunu tanıtarak, gıda israfı yönetiminin karmaşık zorluklarını ele almada potansiyelini incelemektedir.
 
 ## Introduction
