@@ -169,7 +169,9 @@ The Kitche app connects users with surplus food to individuals in the local comm
 ### 4.12. Nosh
 Nosh, the food waste app, connects surplus food providers with those in need, promoting sustainable food distribution. The app features expiration tracking, integrated shopping lists, stock checking, recipe suggestions, and discounted product options. It fosters a community-driven, efficient, and conscientious approach to managing and sharing food resources. [15]
 
-## References
+## 5. Conclusion
+
+## 6.References
 * [1] Luca Fraccascia, Alberto Nastasi, Mobile apps against food waste: Are consumers -willing to use them? A survey research on Italian consumers, Resources, Conservation & Recycling Advances, Volume 18, 2023, 200150, ISSN 2667-3789
 * [2] Machine learning. (2023, November 6). In Wikipedia. https://en.wikipedia.org/wiki/Machine_learning
 * [3] What is Web Programming. (n.d.). In The Power MBA. https://www.thepowermba.com/en/blog/what-is-web-programming
