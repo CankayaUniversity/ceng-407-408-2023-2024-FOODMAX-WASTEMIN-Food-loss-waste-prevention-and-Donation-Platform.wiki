@@ -1,5 +1,5 @@
 ## Abstract
-Food waste is a global crisis with far-reaching economic, environmental, and social consequences. Approximately one-third of all food produced worldwide is wasted, resulting in substantial resource loss, environmental degradation, and food insecurity. Emerging as a response to this critical issue, the FOODFULL-WASTELESS platform utilizes mobile and web technologies to bridge the gap between food donors and recipients, facilitating the redistribution of surplus food to those in need. This comprehensive system employs machine learning, predictive analytics, and AI-driven insights to personalize food donations and reduce waste. This literature review explores the scope and consequences of food waste, introduces the FOODFULL-WASTELESS platform, and delves into its potential to address the complex challenges of food waste management.
+Food waste is a global crisis with far-reaching economic, environmental, and social consequences. Approximately one-third of worldwide food is wasted, resulting in substantial resource loss, environmental degradation, and food insecurity. Emerging as a response to this critical issue, the FOODFULL-WASTELESS platform utilizes mobile and web technologies to bridge the gap between food donors and recipients, facilitating the redistribution of surplus food to those in need. This comprehensive system employs machine learning, predictive analytics, and AI-driven insights to personalize food donations and reduce waste. This literature review explores the scope and consequences of food waste, introduces the FOODFULL-WASTELESS platform, and delves into its potential to address the complex challenges of food waste management.
 
 ## Introduction
 Food waste is a mounting concern in a world grappling with the challenges of population growth, resource depletion, environmental sustainability, and food security. This review delves into the multifaceted problem of food waste, encompassing its environmental impact, financial repercussions, and societal consequences. It highlights that food waste is not confined to developed nations; emerging nations also face this issue. In response to this global crisis, FOODFULL-WASTELESS is introduced as a comprehensive platform that leverages modern technology to connect food donors and recipients. By personalizing food donations and reducing waste, this platform has the potential to address critical challenges in food waste management.
@@ -116,5 +116,72 @@ Mobile development is the process of creating applications (apps) for mobile dev
 * Auth0: A flexible identity platform that provides authentication and authorization for applications.
 
 ## 4. Related/Similar Applications
+
+| Companies | Rating System | Geolocation | Donation System | Language support | Recommandation System | Different Platforms | Discount System |
+| :------------- | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
+| Foodmax-Wastemin  | X | X | X | X | X | X | X |
+| Bringfood  |  | X | X | X | X |  |  |
+| Wearephenix  | X | X |  | X | X | X | X |
+| Lastminutesottocasa  |  | X |  |  | X |  | X |
+| Foodsharing  |  | X | X |  | X | X |  |
+| Yindii  | X | X |  | X | X | X | X |
+| Flashfood  |  | X |  | X | X | X |  |
+| Too Good To Go  | X | X |  | X | X | X | X |
+| FoodCloud  |  | X |  | X |  |  | X |
+| NoWaste  |  |  |  | X | X |  |  |
+| Olio  | X | X | X | X |  | X |  |
+| Kitche  |  | X | X | X | X | X |  |
+| Nosh  | X | X |  | X |  |  | X |
+
 ### 4.1. Bringfood
-Bringfood is a web application that helps food pantries and other nonprofit organizations in the US to deliver food directly to people in need. The Bringfood application takes an address list and defines multiple delivery routes. The user can control the number of delivery stops or the number of routes needed.
+Bringfood is a web application that helps food pantries and other nonprofit organizations in the US to deliver food directly to people in need. The Bringfood application takes an address list and defines multiple delivery routes. The user can control the number of delivery stops or the number of routes needed.[4]
+
+### 4.2. Wearephenix
+Phenix fights food waste, supports communities by donating surplus products, coaches businesses on efficient stock management, and promotes a fairer world. [5]
+
+### 4.3. Lastminutesottocasa
+Through SMSC's anti-waste system, supermarkets can significantly streamline operations. It cuts expiration date verification time by over 50% and reduces unsold product quantities, thus improving margins. Additionally, it automates sending enticing digital brochure offers to customers, fostering engagement and communicating the store's green commitment effectively. [6]
+
+### 4.4. Foodsharing
+Foodsharing.de is a German-based initiative committed to reducing food waste and promoting a sustainable approach to food consumption. The company operates as a platform that connects individuals, local businesses, and volunteers to rescue surplus food that would otherwise go to waste. [7]
+
+### 4.5. Yindii
+Thailand-based app to prevent food waste. An application that allows restaurants to sell their leftover food at a discount, especially during the COVID-19 period. [8]
+
+### 4.6. Flashfood
+An application that prevents the purchase of cheap products and food waste by seeing the discounted products around. The products previously paid by the user are supplied from the markets and a win-win situation occurs for both parties. [9]
+
+### 4.7. Too Good To Go
+They are on a mission to minimize food waste. They achieve this by connecting users of their app with stores that have surplus food.  This is one of the most common practices in Europe and America. It is very common especially among low-income groups and students. [10]
+
+### 4.8. FoodCloud
+They aim to transform surplus food into opportunities to make the world a kinder place. In addition, FoodCloud works with more than 600 Irish communities and provides food to those communities. The work carried out directly covers SDG 12.3 and SDG 2 of the United Nations and creates an active solution. [11]
+
+### 4.9. NoWaste
+Application for easily tracking, organizing, and managing food at home . Lists for the freezer, fridge, and pantry allow one to check remaining food, prioritize items for use, plan meals, create shopping lists, avoid unnecessary purchases, cut food waste, and save money. [12]
+
+### 4.10. Olio
+The Olio app aims to reduce food waste by connecting individuals and local businesses, allowing them to share surplus food with their communities rather than discarding it. [13]
+
+### 4.11. Kitche
+The Kitche app connects users with surplus food to individuals in the local community who are in need. Users list available surplus food items, and those interested can connect, and arrange pickup or delivery. The app focuses on sharing, reducing waste, and community-based redistribution of surplus food. [14]
+
+### 4.12. Nosh
+Nosh, the food waste app, connects surplus food providers with those in need, promoting sustainable food distribution. The app features expiration tracking, integrated shopping lists, stock checking, recipe suggestions, and discounted product options. It fosters a community-driven, efficient, and conscientious approach to managing and sharing food resources. [15]
+
+## References
+* [1] Luca Fraccascia, Alberto Nastasi, Mobile apps against food waste: Are consumers -willing to use them? A survey research on Italian consumers, Resources, Conservation & Recycling Advances, Volume 18, 2023, 200150, ISSN 2667-3789
+* [2] Machine learning. (2023, November 6). In Wikipedia. https://en.wikipedia.org/wiki/Machine_learning
+* [3] What is Web Programming. (n.d.). In The Power MBA. https://www.thepowermba.com/en/blog/what-is-web-programming
+* [4] Bring Food, What is Bringfood?, https://bringfood.care/
+* [5] Phenix, Who We Are, https://www.wearephenix.com/en/phenix/qui-sommes-nous/
+* [6] https://www.lastminutesottocasa.it/
+* [7] Foodsharing, Mission, https://foodsharing.de/
+* [8] Yindii City Builder Trailer in Youtube, https://www.yindii.co/
+* [9] FlashFood, How It Works, https://www.flashfood.com/#How-it-works
+* [10] Too Good To Go, Introduction, https://www.toogoodtogo.com/en-gb/privacy-policy
+* [11] Food Cloud, About Us, https://food.cloud/
+* [12] No Waste, Home, https://www.nowasteapp.com/
+* [13] Olio, Our Vision, https://olioapp.com/en/our-vision/
+* [14] Kitche, How to use the app, https://kitche.co/tutorial/
+* [15] Nosh, About, https://nosh.tech/#about
