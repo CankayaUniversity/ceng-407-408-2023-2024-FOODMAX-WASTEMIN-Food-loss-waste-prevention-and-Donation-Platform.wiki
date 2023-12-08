@@ -19,14 +19,8 @@ FOODMAX-WASTEMIN envisions a world where surplus food is efficiently channeled t
 FOODMAX-WASTEMIN serves as a dynamic and inclusive platform, acting as a central hub for donors and recipients. By leveraging cutting-edge mobile and web technologies, the platform empowers a diverse range of donors—farmers, manufacturers, food service companies, and retailers—to easily share information about surplus food. Simultaneously, it provides a user-friendly interface for recipients, facilitating seamless access to the food they require.
 
 ### 2. 1. 3. Features and Functionality:
-* User Profiles://
+* User Profiles:
 Users can create profiles with preferences, dietary restrictions, and other relevant information.
-
-* Donor Interface:
-Donors (farmers, manufacturers, retailers) can post information about available food, including quantity, geolocation, shelf life, and expiration date.
-
-* //Recipient Interface:
-Recipients can search for available food, make reservations, and receive personalized recommendations.
 
 * Volunteer Opportunities:
 Users can volunteer for food distribution or collection efforts.
@@ -63,7 +57,7 @@ With FOODMAX-WASTEMIN, we aspire to create a future where surplus food becomes a
 
 # 3. Requirements Specification
 
-## 3. 1. User Interface Requirements
+## 3. 1. Interface Requirements
 
 ### 3. 1. 1. User Interfaces
 A clear dashboard outlining the food contributions and alerts that are accessible is displayed when the user interface opens. Users create custom profiles by entering their nutritional needs, volunteer interests, and preferences. Filtering by kind, amount, location, and expiration date, they browse food offerings.
@@ -89,7 +83,7 @@ Additionally, users using desktop or laptop computers can use the site. Indicate
 * GPS (location services):
 For geolocation functionality, the platform might make use of location services. Indicate whether mobile device GPS modules are compatible with it, as well as any special needs for precise location monitoring.
 
-* Payment Processing Devices:///
+* Payment Processing Devices:
 Indicate if a feature that allows for donations or financial transactions is compatible with online payment gateways or card readers.
 
 ### 3. 1. 3. Software Interfaces
