@@ -62,8 +62,8 @@ With FOODMAX-WASTEMIN, we aspire to create a future where surplus food becomes a
 ### 3. 1. 1. User Interfaces
 A clear dashboard outlining the food contributions and alerts that are accessible is displayed when the user interface opens. Users create custom profiles by entering their nutritional needs, volunteer interests, and preferences. Filtering by kind, amount, location, and expiration date, they browse food offerings.
 
-Users tap or click to request food, and donors receive alerts for confirmation. Expiration dates, handling directions, and storage information are all included in the safety precautions for each listing. Users receive notifications about new donations, confirmations, and collection times along with helpful reminders to help them remember not to miss any pickups.
-
+Users request food, and donors receive alerts for confirmation. Expiration dates, handling directions, and storage information are all included in the safety precautions for each listing. Users receive notifications about new donations, confirmations, and collection times along with helpful reminders to help them remember not to miss any pickups.
+  
 Opportunities for volunteering are displayed in sections, and accessibility is guaranteed with language choices. By rating givers and receivers, users encourage accountability and confidence. In order to facilitate simple navigation and active engagement in decreasing food waste and helping those in need, our interface strives for an intuitive experience.
 
 ### 3. 1. 2. Hardware Interfaces
