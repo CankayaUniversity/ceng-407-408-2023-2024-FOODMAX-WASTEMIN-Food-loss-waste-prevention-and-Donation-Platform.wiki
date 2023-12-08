@@ -165,9 +165,12 @@ The system should be easy to maintain and update.
 ## 4. 1. Use Cases
 ### 4.1.1 Register
 
-<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/99ba34ec-580a-4a06-8e83-62eb1ff4298df" />
+
+<img width="468" height="200" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/aeccdcc5-6d2e-4394-8742-b28e0f62d072" />
 
 Actor: User
+
+
 Use Case Number: UC1
 
 Overview: This use case is for the user's action to use the system features.
@@ -202,7 +205,41 @@ Alternative Flow Description(Secondary Scenario):
 
 
 ### 4.1.2. Login
-//Going to add Use Case
+<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/e2a53160-c99d-45d7-a92a-e10059fb3556" />
+
+Actor: User
+Use Case Number: UC2
+
+Overview:  It is the system that the user loads the information system to connect and use it.
+
+Related Use Cases: UC1
+
+Typical Flow Description(Primary Scenario):
+
+-Precondition:
+* The user must be enrolled in the system to log in.
+
+-Postcondition:
+* The user has successfully logged in and is ready to use the system.
+
+1. The user first opens the application.
+2. The user enters an e-mail and password to log in to the system.
+3. The system checks the entered information and approves it.
+4. The user logs into the system.
+
+
+Alternative Flow Description(Secondary Scenario):
+
+Precondition:
+* The user entered account details during Sign-in.
+
+Postcondition:
+* The system notifies the user of the invalid account details and guides them to correct the errors.
+
+1. The user opens the application.
+2. The user enters an e-mail, and password to login into the system.
+3. The system checks the entered information and rejects it.
+4. The system notifies the user of the invalid account details and guides them to correct the errors. If the data are valid, the account is created successfully. If not, the corrective loop continues until valid details are provided.
 
 
 
@@ -274,6 +311,7 @@ Overview: The Update Post use case allows Food Providers to apply updates to foo
 Related Use Cases: UC2, UC3
 
 Typical Flow Description(Primary Scenario):
+
 Precondition
 * The Food Provider is logged into the system (UC1).
 * The Food Provider has accessed the "Update Post" feature during the food information posting process.
