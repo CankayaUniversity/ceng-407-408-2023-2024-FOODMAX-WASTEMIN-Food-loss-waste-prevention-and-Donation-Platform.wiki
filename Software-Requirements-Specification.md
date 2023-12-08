@@ -201,6 +201,8 @@ Postcondition:
 5. The system notifies the user of the invalid account details and guides them to correct the errors. If the data are valid, the account is created successfully. If not, the corrective loop continues until valid details are provided.
 
 ### 4.1.2. Login
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/0dc4dc2a-6eb8-4298-9ea1-5f61c10e1feb)
+
 Actor: User
 Use Case Number: UC2
 
