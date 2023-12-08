@@ -19,26 +19,26 @@ FOODMAX-WASTEMIN envisions a world where surplus food is efficiently channeled t
 FOODMAX-WASTEMIN serves as a dynamic and inclusive platform, acting as a central hub for donors and recipients. By leveraging cutting-edge mobile and web technologies, the platform empowers a diverse range of donors—farmers, manufacturers, food service companies, and retailers—to easily share information about surplus food. Simultaneously, it provides a user-friendly interface for recipients, facilitating seamless access to the food they require.
 
 ### 2. 1. 3. Features and Functionality:
-*Language and Filter Options:
+* Language and Filter Options:
 The platform will support multiple languages and provide filters for users to refine food donation searches.
 
-*Machine Learning Matching:
+* Machine Learning Matching:
 ML can intelligently match donors and recipients based on their preferences and locations. By analyzing user behavior and donation history, the system optimizes donors and recipients, ensuring effective and relevant food distribution. Machine learning models can predict when surplus food might be available by analyzing historical data and patterns. This enables better planning and distribution of resources, ensuring that donations are distributed effectively.
 The system optimizes the timing of reminders based on your past interactions and behavior, ensuring that reminders are personalized to enhance your engagement. Our Notifications and Reminders feature leverages machine learning to personalize every interaction.
 
-*Notifications and Reminders:
+* Notifications and Reminders:
 Receive instant updates on new donations, confirmations for your reservations, and friendly reminders for pick-ups. Stay connected to the community and ensure you never miss an opportunity to contribute or receive. It's our way of making sure your journey with us is seamless, efficient, and always on your radar.
 
-*Rating and Feedback System:
+* Rating and Feedback System:
 Rating and Feedback System allows users to provide valuable input on donors and recipients. Share your experiences, rate contributions, and contribute to a transparent, collaborative environment. Your feedback is not just a comment; it's a catalyst for positive change within our shared commitment to minimize food waste by making Food providers trustable.
 
-*Rewarding System:
+* Rewarding System:
 Users will earn badges based on meaningful contributions, moving beyond purchase count to recognize positive actions. Achievements may include titles like "Sustainable Shopper," "Community Champion," or "Zero-Waste Warrior." Users receive personalized notifications when they achieve a new badge, adding a sense of accomplishment and recognition to their efforts. This notification highlights their positive impact on the FOODMAX-WASTEMIN community.
 
-*Admin Dashboard:
+* Admin Dashboard:
 Admin Dashboard is the hub for administrators, offering instant insights into food donations and utilization. With real-time reports and analytics, administrators can make informed decisions, ensuring that every action taken resonates with our mission to minimize food waste. It's more than a tool—it's the pulse of positive change within our community.
 
-*Security and Privacy:
+* Security and Privacy:
 Our platform employs secure authentication to ensure that only authorized users access their accounts, safeguarding your personal information. Additionally, stringent data protection measures are in place to shield your details from unauthorized access. Trust that your food journey with us is not only about minimizing waste but also about ensuring your information is handled with the utmost care and security.
 
 
