@@ -238,35 +238,57 @@ Postcondition:
 ### 4.1.3. Posting the Food
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/562c8fb8-6d36-430c-8046-ce5d41300461)
 
-Actor: User
-Use Case Number: UC2
+Actor: Food Provider (e.g., Farmer, Manufacturer, Retailer)
+Use Case Number: UC3
 
-Overview:  It is the system that the user loads the information system to connect and use it.
+Overview: Posting the food information use case enables Food Providers to share information about available food on the platform. This information includes details such as the type of food, quantity, geolocation, shelf life, expiration date, food safety guidelines, and handling instructions. Food Providers can choose to list the food for sale or make it available for donation through the "askıda" feature.
 
-
-Related Use Cases: UC1
+Related Use Cases: UC1, UC2
 
 Typical Flow Description(Primary Scenario):
 
 Precondition:
-* The user must be enrolled in the system to log in.
+* The Food Provider is logged into the system (UC1).
+* The Food Provider can access the “Posting the food information” feature.
 
 Postcondition:
-1. The user has successfully logged in and used the system.
-2. The user first opens the application.
-3. The user enters e-mail, name, surname, password, and location to register in the system.
-4. The system checks the entered information and approves it. 
-5. The user successfully registers in the system.
-6. The user logs into the system.
+* The food information is visible on the platform for potential recipients.
+* Users (Recipients) can search for and find this listing based on their preferences and needs (UC2).
+
+1. The system displays the "Posting the food information" form.
+2. Food Provider navigates to the "Posting the food information" section of the platform.
+3. The system prompts the Food Provider to input details about the food information:
+> * Type of food.
+> * Quantity available.
+> * Geolocation or location where the food is available.
+> * Shelf life and expiration date.
+> * Information on food safety guidelines and handling instructions.
+> * Whether the food is on sale or available for donation through the "askıda" feature.
+4. The Food Provider provides the necessary details.
+5. The system validates the information entered by the Food Provider.
+6. The food information is posted on the platform if the information is valid.
 
 Alternative Flow Description(Secondary Scenario):
 
-Precondition:
-* The user entered account details during Sign-in.
-
+Precondition
+* The Food Provider is logged into the system (UC1).
+* The Food Provider can access the “Post a Listing” feature.
+	
 Postcondition:
-1. The system notifies the user of the invalid account details and guides them to correct the errors.
-2. The user opens the application.
-3. The user enters an email, and password to login into the system.
-4. The system checks the entered information and rejects it.
-5. The system notifies the user of the invalid account details and guides them to correct the errors. If the data are valid, the account is created successfully. If not, the corrective loop continues until valid details are provided.
+1. The listing is published on the platform and becomes visible to potential buyers.
+2. The system displays the "Posting the food information" form.
+3. The Food Provider navigates to the "Posting the food information" section of the platform.
+4. The system instructs the Food Provider to input details about the food listing:
+> * Type of food.
+> * Quantity available.
+> * Geolocation or location where the food is available.
+> * Shelf life and expiration date.
+> * Information on food safety guidelines and handling instructions.
+> * Whether the food is on sale or available for donation through the "askıda" feature.
+5. The Food Provider provides the necessary details.
+6. The system offers the Food Provider the option to specify discount details.
+7. The Food Provider determines the discount details.
+8. The system verifies the information entered by the Food Provider.
+9. The Food information is published on the platform and becomes visible to potential buyers if the information is valid.
+
+
