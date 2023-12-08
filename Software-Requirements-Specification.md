@@ -291,4 +291,44 @@ Postcondition:
 8. The system verifies the information entered by the Food Provider.
 9. The Food information is published on the platform and becomes visible to potential buyers if the information is valid.
 
+### 4.1.4. Update Post
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/305b0764-c88c-4deb-8347-e6d98c2b5e0a)
+
+Actor: Food Provider (e.g., Farmer, Manufacturer, Retailer)
+
+Use Case Number: UC4
+
+Overview: The Update Post use case allows Food Providers to apply updates to food items listed during the posting process. This feature allows the Food Provider to attract potential buyers by offering up-to-date features.
+
+Related Use Cases: UC2, UC3
+
+Typical Flow Description(Primary Scenario):
+Precondition
+* The Food Provider is logged into the system (UC1).
+* The Food Provider has accessed the "Update Post" feature during the food information posting process.
+
+Postcondition:
+* Updates are applied to the food product and the listing is successfully published on the platform.
+	
+1. The system prompts the Food Provider to supply update details during the food information posting process.
+2. The Food Provider decides to apply updates to the listed food item.
+3. The system guides the Food Provider to enter the update details.
+4. The Food Provider provides the required update details.
+5. The system validates the entered update information.
+6. If the update details are valid, the system applies the update to the listed food item.
+7. The Food Provider completes the remaining steps of the food information posting process as outlined in UC3 (Posting the food information).
+8. The system verifies all entered information, including the updates, and if everything is valid, the listing is successfully posted on the platform.
+
+Alternative Flow Description(Secondary Scenario):
+Precondition
+* The Food Provider has accessed the "Update Post" feature during the food information posting process.
+
+Postcondition:
+* The system notifies the Food Provider of the invalid update details and guides them to correct the errors.
+
+1. If the entered update details are incomplete or invalid, the system provides an error message.
+2. The Food Provider is directed to correct the errors in the update information.
+3. The Food Provider revises the update details.
+4. The system re-validates the corrected update information.
+5. If the update details are now valid, the Food Provider proceeds with the posting food information process. If not, the corrective loop continues until valid update details are provided.
 
