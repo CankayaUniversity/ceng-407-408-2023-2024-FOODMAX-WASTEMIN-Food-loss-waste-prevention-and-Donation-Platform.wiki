@@ -7,7 +7,7 @@ The purpose of this document is to provide a comprehensive overview of the requi
 The scope of the project includes the development of a web and mobile platform that facilitates the donation, matching, and distribution of surplus food. The platform will utilize machine learning algorithms, predictive analytics, and advanced technologies to create an efficient and personalized system.
 
 ## 1. 3. Glossary
-UI: User Interface
+
 
 # 2. Overall Description
 
@@ -60,7 +60,6 @@ With FOODMAX-WASTEMIN, we aspire to create a future where surplus food becomes a
 * Administrators: Platform administrators overseeing the system.
 * User: Contributing to the system by buying on-sale items and getting donations.
 * Food Provider: Farmers, manufacturers, food service companies, retailers, and donors, submit listings.
-* Volunteers: Users willing to participate in food distribution or collection efforts.
 
 # 3. Requirements Specification
 
@@ -104,23 +103,23 @@ To combat food waste and vulnerability, this interface seeks to establish a feel
 
 ## 3. 2. Functional Requirements
 * User Authentication and Creating Profiles:
-Users can create accounts with personal information.
-Donors (farmers, manufacturers, food service companies, retailers)// and recipients can have separate profiles.
-Users can set preferences and dietary restrictions in their profiles.
+Users could create accounts with personal information.
+Donors (farmers, manufacturers, food service companies, retailers) shall have separate profiles.
+Users shall set preferences and dietary restrictions in their profiles.
 
 * Food Posting:
-Food providers can post information on available food, including quantity, geolocation, distance, shelf life, and expiration date.
-Donors can specify if the food is available for donation at a supermarket through the "askıda" food feature.
+Food providers shall post information on available food, including quantity, geolocation, distance, shelf life, and expiration date.
+Donors shall specify if the food is available for donation at a supermarket through the "askıda" food feature.
 
 * Search and Filter:
-Recipients can search for available food based on type, location, quantity, and dietary preferences.
-Users can filter food donations by type, location, quantity, or dietary preferences.
+Recipients could search for available food based on type, location, quantity, and dietary preferences.
+Users shall filter food donations by type, location, quantity, or dietary preferences.
 
 * Notifications:
-Users receive notifications about new food donations, reservation confirmations, and reminders for pick-up.
+Users shall receive notifications about new food donations, reservation confirmations, and reminders for pick-up.
 
 * Rating and Feedback:
-Users can//shall rate and provide feedback on food providers.
+Users shall rate and provide feedback on food providers.
 
 * Food Safety Information:
 Food providers provide information on food safety guidelines and expiration dates to ensure safe consumption.
@@ -129,10 +128,10 @@ Food providers provide information on food safety guidelines and expiration date
 Implement a rewards system to incentivize consistent food donors or businesses.
 
 * Volunteering Options:
-Users can volunteer for food distribution or collection efforts.
+Users could volunteer for food distribution or collection efforts.
 
 * Admin Dashboard:
-Admin can view reports, insights, and analytics on food donations and utilization.
+Admin could view reports, insights, and analytics on food donations and utilization.
 Analytics include trends and patterns in food waste and donations.
 
 * Multilingual Support:
