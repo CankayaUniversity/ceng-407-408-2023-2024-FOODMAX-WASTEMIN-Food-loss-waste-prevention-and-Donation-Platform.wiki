@@ -409,4 +409,130 @@ Postcondition:
 2. Users choose a volunteer work they want to participate in.
 3. Users get confirmation.
 
+### 4.1.7. Input Food Items
+<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/110233716/1bfe99a8-19d0-444e-a8fc-5823f069da8f" />
+
+Use Case Number: UC7
+
+Actor: Donor
+
+Overview: Involves donors listing surplus food items on the platform for recipients to view and request.
+
+Related Use Cases: UC2, UC8
+ 
+Typical Flow Description:
+
+Precondition:
+* The donor is logged into the food-sharing platform.
+* The donor has surplus food items to donate.
+ 
+Postcondition:
+* Food items are listed on the platform for recipients to view and request.
+ 
+1. The donor accesses the platform's donation section to add new listings for surplus food items.
+2. They input details such as food type, quantity, location, and expiration date for the listed items.
+3. The system adds the food listings to the platform's available donations.
+ 
+Alternative Flow Description:
+
+Precondition:
+* The donor is logged into the food-sharing platform.
+* The donor has surplus food items to donate.
+ 
+Postcondition:
+* Food items are not successfully listed due to an error.
+ 
+1. The donor attempts to add new listings for surplus food items.
+2. If the system encounters an error (e.g., technical issue, incomplete information), it prompts the donor with an error message.
+3. The donor reviews and rectifies the issue causing the error, then re-attempts to list the food items.
+
+
+
+
+### 4.1.8. Select Food Items
+<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/110233716/a2030f4e-730e-47d1-9501-564384d82aaf" />
+
+Use Case Number: UC8
+
+Actor: Recipient and Donor
+
+Overview: Involves recipients browsing and selecting available surplus food items listed by donors and sending a request to the donor for the selected items.
+
+Related Use Cases:UC2, UC7
+ 
+Typical Flow Description:
+
+Precondition:
+* The recipient is logged into the food-sharing platform.
+* The recipient is in need of food items available for donation.
+ 
+Postcondition:
+* A request notification is sent to the donor for the selected food items.
+ 
+1. The recipient browses available surplus food listings posted by donors on the platform.
+2. They select specific food items they require and send a request to the donor for those items.
+3. The system generates and sends a notification to the donor informing them of the recipient's request for the selected items.
+ 
+Alternative Flow Description:
+
+Precondition:
+* The recipient is logged into the food-sharing platform.
+* The recipient is in need of food items available for donation.
+ 
+Postcondition:
+* The recipient encounters an error while sending the request.
+ 
+1. The recipient attempts to select and send a request for specific food items.
+
+2. If the system encounters an issue (e.g., network problem, incomplete request), it prompts the recipient with an error message.
+
+3. The recipient reviews and rectifies the issue causing the error, then re-attempts to send the request to the donor.
+
+### 4.1.9. Purchase Food Item
+<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/110233716/975eb303-aca0-44fc-8676-b147375f7ef8"  />
+
+Use Case Number: UC9
+
+Actor: Buyer
+
+Overview: The Making a Purchase use case allows buyers to select surplus food items listed by businesses, add them to a cart, confirm the purchase, and process the payment for the selected items. The use case involves browsing through available food listings, adding items to the cart, confirming the purchase, and initiating the payment process through the platform's payment gateway.
+
+Related Use Cases:UC2
+
+Typical Flow Description:
+
+Precondition:
+* User is logged into the food-sharing platform.
+* User has selected surplus food items for purchase.
+
+Postcondition:
+* Purchased items are recorded in the user's purchase history.
+* Payment is processed successfully.
+* User receives a confirmation of the completed purchase.
+
+1. System displays available food listings from businesses.
+2. User adds selected items to the cart.
+3. User proceeds to the checkout page.
+4. User reviews and confirms the purchase.
+5. System checks availability and stock of selected items.
+6. Payment gateway initiates payment processing.
+7. Payment is successfully processed and confirmed.
+8. User receives a confirmation of the completed purchase.
+
+Alternative Flow Description:
+
+Precondition:
+* User is logged into the food-sharing platform.
+* User has selected surplus food items for purchase.
+
+Postcondition:
+* User receives an error message prompting them to review the selection.
+
+1. System displays available food listings from businesses.
+2. User adds selected items to the cart.
+3. User proceeds to the checkout page.
+4. User reviews and attempts to confirm the purchase.
+5. System detects unavailability or stock depletion of selected items.
+6. User receives an error message indicating unavailable items.
+7. Users are prompted to review and remove unavailable items.
 
