@@ -386,3 +386,27 @@ Postcondition
 6. The user edits the rating and/or comments.
 7. The user submits the edited rating and comments.
 8. The system updates the average rating for the food provider or recipient.
+
+### 4.1.6. Provide Volunteering Action
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/3ff39d91-cc5f-4860-91b1-30c67e217dc2)
+
+Actor: Volunteer, Admin
+
+Use Case Number: UC6
+
+Overview: This use case allows users to participate in volunteer work by choosing an available volunteer posting. The use case allows users to participate in available volunteer work.
+
+Related use cases: UC2
+
+Typical Flow Description(Primary Scenario):
+
+Precondition:
+* User is logged into the system.
+* There exists an available volunteer event recommended to users.
+
+Postcondition:
+1. Users get confirmation.
+2. Users choose a volunteer work they want to participate in.
+3. Users get confirmation.
+
+
