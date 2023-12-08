@@ -51,9 +51,19 @@ FOODMAX-WASTEMIN is committed to reducing food waste, enhancing food security, a
 With FOODMAX-WASTEMIN, we aspire to create a future where surplus food becomes a lifeline for those in need, making positive contributions to social, economic, and environmental well-being.
 
 ## 2. 2. User Characteristic
-* Administrators: Platform administrators overseeing the system.
-* User: Contributing to the system by buying on-sale items and getting donations.
-* Food Provider: Farmers, manufacturers, food service companies, retailers, and donors, submit listings.
+* Administrator and Technical Support Staff: These individuals wear dual hats, serving as Administrators. Guiding stewards overseeing system integrity and tech enablers resolving issues, are the force behind our platform's excellence. Their combined efforts create a reliable, user-friendly space, ensuring a trustworthy environment for seamless user contributions.
+
+* General User: Conscientious and environmentally aware individual who actively contributes to the platform's mission of minimizing food waste. 
+This user is committed to making a positive impact by adopting a two-fold approach: purchasing on-sale items and making donations. 
+
+* Food Provider: Food Providers, including farmers, manufacturers, food service companies, retailers, and donors. Farmers supply fresh, locally sourced produce, while manufacturers and food service companies offer culinary diversity. Retailers bring accessible variety and contribute generously to address food insecurity. Together, they form a dynamic ecosystem, submitting listings that not only provide users with diverse choices but also align with our mission to minimize food waste and foster a sustainable, community-driven approach to food consumption.
+
+* Volunteer: These users generously contribute their time to participate in crucial food distribution and collection efforts. Their commitment ensures surplus food reaches those in need, making them pivotal in our mission to minimize food waste and create a compassionate and interconnected community.
+
+* Donor: Donors play a philanthropic role by contributing surplus or excess food items to those in need. Whether it's unsold goods, close-to-expiration products, or generous donations, their listings help address food insecurity and promote a sense of social responsibility. Donors embody the platform's mission to minimize food waste and make a positive impact on communities.
+
+* Recipients: These individuals, families, and organizations receive nourishment through surplus food donations facilitated by our dedicated Food Providers and Volunteers. By embracing the support of the community, recipients play an essential role in the shared mission of minimizing food waste.
+
 
 # 3. Requirements Specification
 
