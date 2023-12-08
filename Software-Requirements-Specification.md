@@ -200,4 +200,36 @@ Postcondition:
 4. The system checks the entered information and rejects it.
 5. The system notifies the user of the invalid account details and guides them to correct the errors. If the data are valid, the account is created successfully. If not, the corrective loop continues until valid details are provided.
 
+### 4.1.2. Login
+Actor: User
+Use Case Number: UC2
+
+Overview:  It is the system that the user loads the information system to connect and use it.
+
+Related Use Cases: UC1
+
+Typical Flow Description(Primary Scenario):
+
+Precondition:
+* The user must be enrolled in the system to log in.
+
+Postcondition:
+1. The user has successfully logged in and used the system.
+2. The user first opens the application.
+3. The user enters e-mail, name, surname, password, and location to register in the system.
+4. The system checks the entered information and approves it. 
+5. The user successfully registers in the system.
+6. The user logs into the system.
+
+Alternative Flow Description(Secondary Scenario):
+
+Precondition:
+* The user entered account details during Sign-in.
+
+Postcondition:
+1. The system notifies the user of the invalid account details and guides them to correct the errors.
+2. The user opens the application.
+3. The user enters an email, and password to login into the system.
+4. The system checks the entered information and rejects it.
+5. The system notifies the user of the invalid account details and guides them to correct the errors. If the data are valid, the account is created successfully. If not, the corrective loop continues until valid details are provided.
 
