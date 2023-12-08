@@ -163,12 +163,11 @@ The system should be easy to maintain and update.
 
 # 4. Analysis UML
 ## 4. 1. Use Cases
-### 4.1.1 Sign up
+### 4.1.1 Register
 
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/aaa1c25f-e4fb-4e46-b502-80b3b1739cd5)
+<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/99ba34ec-580a-4a06-8e83-62eb1ff4298df" />
 
-Actor: User, Donor, Admin
-
+Actor: User
 Use Case Number: UC1
 
 Overview: This use case is for the user's action to use the system features.
@@ -178,62 +177,34 @@ Related Use Cases: -
 Typical Flow Description(Primary Scenario):
 
 Precondition:
-* The user must enter an e-mail, name, surname, diet, allergies, preferred foods, password, and location to register in the system.
+* The user opens the application.
 
 Postcondition:
-1. The user has successfully registered in the system.
-2. The user opens the application.
-3. The user enters e-mail, name, surname, password, location, preferences, dietary restrictions, language, and user type to register in the system.
-4. The system checks the entered information and approves it.
-5. The user successfully registers in the system.
-6. The user logs into the system.
+* The user has successfully registered in the system.
+
+1. The user opens the application.
+2. The user enters e-mail, name, surname, password, location, preferences, dietary restrictions, language, and user type to register in the system.
+3. The system checks the entered information and approves it.
+4. The user successfully registers in the system.
 
 Alternative Flow Description(Secondary Scenario):
 
-Precondition:
+-Precondition:
 * The user entered account details during registration.
 
-Postcondition:
-1. The system notifies the user of the invalid account details and guides them to correct the errors.
-2. The user opens the application.
-3. The user enters e-mail, name, surname, password, location,  preferences, dietary restrictions, language, and user type to register in the system.
-4. The system checks the entered information and rejects it.
-5. The system notifies the user of the invalid account details and guides them to correct the errors. If the data are valid, the account is created successfully. If not, the corrective loop continues until valid details are provided.
+-Postcondition:
+* The system notifies the user of the invalid account details and guides them to correct the errors.
+
+1. The user opens the application.
+2. The user enters e-mail, name, surname, password, location,  preferences, dietary restrictions, language, and user type to register in the system.
+3. The system checks the entered information and rejects it.
+4. The system notifies the user of the invalid account details and guides them to correct the errors. If the data are valid, the account is created successfully. If not, the corrective loop continues until valid details are provided.
+
 
 ### 4.1.2. Login
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/0dc4dc2a-6eb8-4298-9ea1-5f61c10e1feb)
+//Going to add Use Case
 
-Actor: User
-Use Case Number: UC2
 
-Overview:  It is the system that the user loads the information system to connect and use it.
-
-Related Use Cases: UC1
-
-Typical Flow Description(Primary Scenario):
-
-Precondition:
-* The user must be enrolled in the system to log in.
-
-Postcondition:
-1. The user has successfully logged in and used the system.
-2. The user first opens the application.
-3. The user enters e-mail, name, surname, password, and location to register in the system.
-4. The system checks the entered information and approves it. 
-5. The user successfully registers in the system.
-6. The user logs into the system.
-
-Alternative Flow Description(Secondary Scenario):
-
-Precondition:
-* The user entered account details during Sign-in.
-
-Postcondition:
-1. The system notifies the user of the invalid account details and guides them to correct the errors.
-2. The user opens the application.
-3. The user enters an email, and password to login into the system.
-4. The system checks the entered information and rejects it.
-5. The system notifies the user of the invalid account details and guides them to correct the errors. If the data are valid, the account is created successfully. If not, the corrective loop continues until valid details are provided.
 
 ### 4.1.3. Posting the Food
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/562c8fb8-6d36-430c-8046-ce5d41300461)
