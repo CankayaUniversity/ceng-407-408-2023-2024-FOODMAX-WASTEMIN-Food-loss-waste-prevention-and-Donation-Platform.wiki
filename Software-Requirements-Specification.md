@@ -166,3 +166,41 @@ The system should be easy to maintain and update.
 
 # 4. Analysis UML
 ## 4. 1. Use Cases
+### 4.1.1 Sign up
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/aaa1c25f-e4fb-4e46-b502-80b3b1739cd5)
+
+Actor: User, Donor, Admin
+
+Use Case Number: UC1
+
+Overview: This use case is for the user's action to use the system features.
+
+Related Use Cases: -
+
+Typical Flow Description(Primary Scenario):
+
+Precondition:
+* The user must enter an e-mail, name, surname, diet, allergies, preferred foods, password, and location to register in the system.
+
+Postcondition:
+1. The user has successfully registered in the system.
+2. The user opens the application.
+3. The user enters e-mail, name, surname, password, location, preferences, dietary restrictions, language, and user type to register in the system.
+4. The system checks the entered information and approves it.
+5. The user successfully registers in the system.
+6. The user logs into the system.
+
+Alternative Flow Description(Secondary Scenario):
+
+Precondition:
+* The user entered account details during registration.
+
+Postcondition:
+1. The system notifies the user of the invalid account details and guides them to correct the errors.
+2. The user opens the application.
+3. The user enters e-mail, name, surname, password, location,  preferences, dietary restrictions, language, and user type to register in the system.
+4. The system checks the entered information and rejects it.
+5. The system notifies the user of the invalid account details and guides them to correct the errors. If the data are valid, the account is created successfully. If not, the corrective loop continues until valid details are provided.
+
+
