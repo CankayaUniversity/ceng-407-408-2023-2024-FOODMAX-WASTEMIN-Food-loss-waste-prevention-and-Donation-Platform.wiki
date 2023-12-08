@@ -332,3 +332,57 @@ Postcondition:
 4. The system re-validates the corrected update information.
 5. If the update details are now valid, the Food Provider proceeds with the posting food information process. If not, the corrective loop continues until valid update details are provided.
 
+### 4.1.5. Post Rate or Comment
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/7789d1f4-ab48-41fa-b16f-bd50a262442c)
+
+Overview: This use case enables users to provide feedback on food providers and recipients through a rating system and comments. This feature enhances the community engagement aspect of the platform, allowing users to share their experiences and contribute to the reputation of donors and recipients.
+
+Related use cases: UC3
+
+Typical Flow Description(Primary Scenario):
+
+Precondition:
+* User is logged into the system.
+* User navigates to a food provider's or recipient's profile page.
+
+Postcondition:
+1. The system records the ratings and comments made by users.
+2. Average rating for the food provider or recipient is updated.
+3. The system records the ratings and comments made by users.
+4 The average rating for the food provider or recipient is updated.
+5. The user selects a food provider or recipient.
+6. The user views the profile page of the selected entity.
+7. The user finds and clicks on the "Rate and Comment" button.
+8. The system presents a form for the user to input a rating (e.g., on a scale of 1 to 5) and provide comments.
+9. The user can choose to input a rating, provide comments, or both.
+10. The user submits the rating and/or comments.
+11. The system updates the average rating for the food provider or recipient.
+
+Alternative Flow Description(Secondary Scenario):
+
+* 1st
+
+Precondition
+* User is on the rating and commenting form.
+
+* Postcondition
+1. User gets an error message.
+2. The system shows the relevant prompts to the user to provide both a rating and comments.
+3. The user can choose to fill out the rating, leave comments, or both.
+4. The user attempts to submit the form.
+5. The system validates the input and updates the average rating for the food provider or recipient accordingly.
+
+* 2nd
+
+Precondition
+* The user has already left a rating and a comment.
+	
+Postcondition
+1. User's edited rating and comment are recorded in the system.
+2. Average rating for the food provider or recipient is updated.
+3. The user returns to the profile page of the food provider or recipient.
+4. The user clicks on the "Edit Rating and Comment" button.
+5. The system displays the existing ratings and comments.
+6. The user edits the rating and/or comments.
+7. The user submits the edited rating and comments.
+8. The system updates the average rating for the food provider or recipient.
