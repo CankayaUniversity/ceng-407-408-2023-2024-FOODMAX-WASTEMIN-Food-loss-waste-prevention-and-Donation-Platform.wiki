@@ -545,3 +545,9 @@ Postcondition:
 6. User receives an error message indicating unavailable items.
 7. Users are prompted to review and remove unavailable items.
 
+## 4. 2. DFD Diagrams
+### 4.2.1. Level 0 DFD
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/134106153/0b22e1a7-1851-466c-bc94-5808c3c97c87)
+
+### 4.2.2. Level 1 DFD
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/134106153/44db1174-3c57-4ccc-82e6-2858d1d65f10)
