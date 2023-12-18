@@ -399,7 +399,7 @@ Postcondition
 ### 4.1.6. Provide Volunteering Action
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/3ff39d91-cc5f-4860-91b1-30c67e217dc2)
 
-Actor: Volunteer, Admin
+Actor: Volunteer
 
 Use Case Number: UC6
 
