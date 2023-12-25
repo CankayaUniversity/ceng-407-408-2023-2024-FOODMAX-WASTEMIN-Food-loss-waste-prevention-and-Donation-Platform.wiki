@@ -241,108 +241,120 @@ Postcondition:
 ### 4.1.3. Posting the Food
 <img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/e1ca4fe2-fd07-4d99-9645-9845079aa039" />
 
-Actor: Food Provider (e.g., Farmer, Manufacturer, Retailer)
+Actor: User  (Food Providers)
+
 Use Case Number: UC3
 
-Overview: Posting the food information use case enables Food Providers to share information about available food on the platform. This information includes details such as the type of food, quantity, geolocation, shelf life, expiration date, food safety guidelines, and handling instructions. Food Providers can choose to list the food for sale or make it available for donation through the "askıda" feature.
+Overview: Posting the food information use case enables Users to share information about available food on the platform. This information includes details such as the type of food, quantity, geolocation, shelf life, expiration date, food safety guidelines, and handling instructions. Users can choose to list the food for sale or make it available for donation through the "askıda" feature.
+
 
 Related Use Cases: UC1, UC2
 
 Typical Flow Description(Primary Scenario):
 
 Precondition:
-* The Food Provider is logged into the system (UC1).
-* The Food Provider can access the “Posting the food information” feature.
+* The User is logged into the system (UC1).
+* The User has access to the “Posting the food information” feature.
+
 
 Postcondition:
-* The food information is visible on the platform for potential recipients.
+* The food information is visible on the platform for potential Users (Recipients).
 * Users (Recipients) can search for and find this listing based on their preferences and needs (UC2).
 
 1. The system displays the "Posting the food information" form.
-2. Food Provider navigates to the "Posting the food information" section of the platform.
-3. The system prompts the Food Provider to input details about the food information:
+2. The User (Food Provider) navigates to the "Posting the food information" section of the platform.
+3. The system prompts the User to input details about the food information:
 > * Type of food.
 > * Quantity available.
 > * Geolocation or location where the food is available.
 > * Shelf life and expiration date.
 > * Information on food safety guidelines and handling instructions.
 > * Whether the food is on sale or available for donation through the "askıda" feature.
-4. The Food Provider provides the necessary details.
-5. The system validates the information entered by the Food Provider.
+4. The User (Food Provider) provides the necessary details.
+5. The system validates the information entered by the User (Food Provider).
 6. The food information is posted on the platform if the information is valid.
 
 Alternative Flow Description(Secondary Scenario):
 
 Precondition
-* The Food Provider is logged into the system (UC1).
-* The Food Provider can access the “Post a Listing” feature.
+* The User (Food Provider) is logged into the system (UC1).
+* The User (Food Provider) can access the “Post a Listing” feature.
 	
 Postcondition:
-1. The listing is published on the platform and becomes visible to potential buyers.
-2. The system displays the "Posting the food information" form.
-3. The Food Provider navigates to the "Posting the food information" section of the platform.
-4. The system instructs the Food Provider to input details about the food listing:
+* The listing is published on the platform and becomes visible to potential buyers.
+
+1. The system displays the "Posting the food information" form.
+2. The User (Food Provider) navigates to the "Posting the food information" section of the platform.
+3. The system instructs the User (Food Provider) to input details about the food listing:
 > * Type of food.
 > * Quantity available.
 > * Geolocation or location where the food is available.
 > * Shelf life and expiration date.
 > * Information on food safety guidelines and handling instructions.
 > * Whether the food is on sale or available for donation through the "askıda" feature.
-5. The Food Provider provides the necessary details.
-6. The system offers the Food Provider the option to specify discount details.
-7. The Food Provider determines the discount details.
-8. The system verifies the information entered by the Food Provider.
-9. The Food information is published on the platform and becomes visible to potential buyers if the information is valid.
+4. The User provides the necessary details.
+5. The system offers the User the option to specify discount details.
+6. The User determines the discount details.
+7. The system verifies the information entered by the User.
+8. The Food information is published on the platform and becomes visible to potential buyers if the information is valid.
+
 
 ### 4.1.4. Update Post
 <img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/efb14641-e897-4e66-9e65-c580242c4f74" />
 
 
-Actor: Food Provider (e.g., Farmer, Manufacturer, Retailer)
+Actor: User  (Food Providers)
 
 Use Case Number: UC4
 
-Overview: The Update Post use case allows Food Providers to apply updates to food items listed during the posting process. This feature allows the Food Provider to attract potential buyers by offering up-to-date features.
+Overview:  The Update Post use case allows the User to apply updates to food items listed during the posting process. This feature allows the User to attract potential buyers by offering up-to-date features.
 
 Related Use Cases: UC2, UC3
 
 Typical Flow Description(Primary Scenario):
 
 Precondition
-* The Food Provider is logged into the system (UC1).
-* The Food Provider has accessed the "Update Post" feature during the food information posting process.
+* The User is logged into the system (UC1).
+* The User has accessed the "Update Post" feature during the food information posting process.
+
 
 Postcondition:
 * Updates are applied to the food product and the listing is successfully published on the platform.
 	
-1. The system prompts the Food Provider to supply update details during the food information posting process.
-2. The Food Provider decides to apply updates to the listed food item.
-3. The system guides the Food Provider to enter the update details.
-4. The Food Provider provides the required update details.
+1. The system prompts the User to supply update details during the food information posting process.
+2. The User decides to apply updates to the listed food item.
+3. The system guides the User to enter the update details.
+4. The User provides the required update details.
 5. The system validates the entered update information.
 6. If the update details are valid, the system applies the update to the listed food item.
-7. The Food Provider completes the remaining steps of the food information posting process as outlined in UC3 (Posting the food information).
+7. The User completes the remaining steps of the food information posting process as outlined in UC3 (Posting the food information).
 8. The system verifies all entered information, including the updates, and if everything is valid, the listing is successfully posted on the platform.
+
 
 Alternative Flow Description(Secondary Scenario):
 Precondition
-* The Food Provider has accessed the "Update Post" feature during the food information posting process.
+* The User has accessed the "Update Post" feature during the food information posting process.
 
 Postcondition:
-* The system notifies the Food Provider of the invalid update details and guides them to correct the errors.
+* The system notifies the User of the invalid update details and guides them to correct the errors.
 
 1. If the entered update details are incomplete or invalid, the system provides an error message.
-2. The Food Provider is directed to correct the errors in the update information.
-3. The Food Provider revises the update details.
+2. The User is directed to correct the errors in the update information.
+3. The User revises the update details.
 4. The system re-validates the corrected update information.
-5. If the update details are now valid, the Food Provider proceeds with the posting food information process. If not, the corrective loop continues until valid update details are provided.
+5. If the update details are now valid, the User proceeds with the posting food information process. If not, the corrective loop continues until valid update details are provided.
+
 
 ### 4.1.5. Post Rate or Comment
 
 <img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/a50b9ee0-5f6e-40c3-a1ea-10013c28ec2d" />
 
+Actor:  Users (Food Provider, Buyer, Recipient)
 
-Overview: This use case enables users to provide feedback on food providers and recipients through a rating system and comments. This feature enhances the community engagement aspect of the platform, allowing users to share their experiences and contribute to the reputation of donors and recipients.
+Use Case Number: UC4
+
+Overview: This use case enables users to provide feedback on Users (food providers) and Users ( recipients) through a rating system and comments. This feature enhances the community engagement aspect of the platform, allowing users to share their experiences and contribute to the reputation of users.
+
 
 Related use cases: UC3
 
@@ -350,20 +362,22 @@ Typical Flow Description(Primary Scenario):
 
 Precondition:
 * User is logged into the system.
-* User navigates to a food provider's or recipient's profile page.
+* The User navigates to a user’s (food provider's or recipient's) profile page.
 
 Postcondition:
+*  The system records the ratings and comments made by users.
+*  Average rating for the food provider or recipient is updated.
+
 1. The system records the ratings and comments made by users.
-2. Average rating for the food provider or recipient is updated.
-3. The system records the ratings and comments made by users.
-4 The average rating for the food provider or recipient is updated.
-5. The user selects a food provider or recipient.
-6. The user views the profile page of the selected entity.
-7. The user finds and clicks on the "Rate and Comment" button.
-8. The system presents a form for the user to input a rating (e.g., on a scale of 1 to 5) and provide comments.
-9. The user can choose to input a rating, provide comments, or both.
-10. The user submits the rating and/or comments.
-11. The system updates the average rating for the food provider or recipient.
+2. The average rating for the user (food provider or recipient) is updated.
+3. The user selects another user (food provider or recipient).
+4. The user views the profile page of the selected entity.
+5. The user finds and clicks on the "Rate and Comment" button.
+6. The system presents a form for the user to input a rating (e.g., on a scale of 1 to 5) and provide comments.
+7. The user can choose to input a rating, provide comments, or both.
+8. The user submits the rating and/or comments.
+9. The system updates the average rating for the user (food provider or recipient).
+
 
 Alternative Flow Description(Secondary Scenario):
 
@@ -372,12 +386,13 @@ Alternative Flow Description(Secondary Scenario):
 Precondition
 * User is on the rating and commenting form.
 
-* Postcondition
-1. User gets an error message.
-2. The system shows the relevant prompts to the user to provide both a rating and comments.
-3. The user can choose to fill out the rating, leave comments, or both.
-4. The user attempts to submit the form.
-5. The system validates the input and updates the average rating for the food provider or recipient accordingly.
+Postcondition
+* User gets an error message.
+* The system shows the relevant prompts to the user to provide both a rating and comments.
+
+1. The user can choose to fill out the rating, leave comments, or both.
+2. The user attempts to submit the form.
+3. The system validates the input and updates the average rating for the user (food provider or recipient) accordingly.
 
 * 2nd
 
@@ -385,21 +400,23 @@ Precondition
 * The user has already left a rating and a comment.
 	
 Postcondition
-1. User's edited rating and comment are recorded in the system.
-2. Average rating for the food provider or recipient is updated.
-3. The user returns to the profile page of the food provider or recipient.
-4. The user clicks on the "Edit Rating and Comment" button.
-5. The system displays the existing ratings and comments.
-6. The user edits the rating and/or comments.
-7. The user submits the edited rating and comments.
-8. The system updates the average rating for the food provider or recipient.
+* User's edited rating and comment are recorded in the system.
+* Average rating for the user (food provider or recipient) is updated.
+
+1. The user returns to the profile page of the food provider or recipient.
+2. The user clicks on the "Edit Rating and Comment" button.
+3. The system displays the existing ratings and comments.
+4. The user edits the rating and/or comments.
+5. The user submits the edited rating and comments.
+6. The system updates the average rating for the user (food provider or recipient).
+
 
 ### 4.1.6. Provide Volunteering Action
 <img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/fdf2c37d-ff73-41de-93be-8e7e5cba90a8" />
 
 
 
-Actor: Volunteer
+Actor: User(Volunteer)
 
 Use Case Number: UC6
 
@@ -414,49 +431,54 @@ Precondition:
 * There exists an available volunteer event recommended to users.
 
 Postcondition:
-1. Users get confirmation.
-2. Users choose a volunteer work they want to participate in.
-3. Users get confirmation.
+* Users get confirmation.
+
+1. Users choose a volunteer work they want to participate in.
+2. Users get confirmation.
 
 ### 4.1.7. Input Food Items
 <img width="468" height="200" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/176554f4-0b1b-461f-bc18-f3b9c1f683ab" />
 
 
 
-
 Use Case Number: UC7
 
-Actor: Donor
+Actor: User
 
-Overview: Involves donors listing surplus food items on the platform for recipients to view and request.
+Overview:  Involves users who donate food listing surplus food items on the platform for users who receive food to view and request.
+
 
 Related Use Cases: UC2, UC8
  
 Typical Flow Description:
 
 Precondition:
-* The donor is logged into the food-sharing platform.
-* The donor has surplus food items to donate.
+* The user who donates food is logged into the food-sharing platform.
+* The user who donates food has surplus food items to donate.
+
  
 Postcondition:
 * Food items are listed on the platform for recipients to view and request.
  
-1. The donor accesses the platform's donation section to add new listings for surplus food items.
+1. The user who donates food accesses the platform's donation section to add new listings for surplus food items.
 2. They input details such as food type, quantity, location, and expiration date for the listed items.
 3. The system adds the food listings to the platform's available donations.
+
  
 Alternative Flow Description:
 
 Precondition:
-* The donor is logged into the food-sharing platform.
-* The donor has surplus food items to donate.
+* The user who donates food is logged into the food-sharing platform.
+* The user who donates food has surplus food items to donate.
+
  
 Postcondition:
 * Food items are not successfully listed due to an error.
  
-1. The donor attempts to add new listings for surplus food items.
-2. If the system encounters an error (e.g., technical issue, incomplete information), it prompts the donor with an error message.
-3. The donor reviews and rectifies the issue causing the error, then re-attempts to list the food items.
+1. The user who donates food attempts to add new listings for surplus food items.
+2. If the system encounters an error (e.g., a technical issue or incomplete information), it prompts the user with an error message.
+3. The user reviews and rectifies the issue causing the error, then re-attempts to list the food items.
+
 
 
 
@@ -466,39 +488,39 @@ Postcondition:
 
 Use Case Number: UC8
 
-Actor: Recipient and Donor
+Actor: User (Donor, Recipient)
 
-Overview: Involves recipients browsing and selecting available surplus food items listed by donors and sending a request to the donor for the selected items.
+Overview: Involves user who receives food browsing and selecting available surplus food items listed by the user who donates food and sending a request to the user for the selected items.
 
 Related Use Cases:UC2, UC7
  
 Typical Flow Description:
 
 Precondition:
-* The recipient is logged into the food-sharing platform.
-* The recipient is in need of food items available for donation.
+* The user is logged into the food-sharing platform.
+* The user who receives food needs food items available for donation.
+
  
 Postcondition:
-* A request notification is sent to the donor for the selected food items.
+* A request notification is sent to the user who donates food for the selected food items.
  
-1. The recipient browses available surplus food listings posted by donors on the platform.
-2. They select specific food items they require and send a request to the donor for those items.
-3. The system generates and sends a notification to the donor informing them of the recipient's request for the selected items.
+1. The user who receives food browses available surplus food listings posted by donors on the platform.
+2. They select specific food items they require and send a request to the user who donates food for those items.
+3. The system generates and sends a notification to the donor informing them of the user who receives a food request for the selected items
  
 Alternative Flow Description:
 
 Precondition:
-* The recipient is logged into the food-sharing platform.
-* The recipient is in need of food items available for donation.
+* The user who receives food is logged into the food-sharing platform.
+* The user who receives food requires food items available for donation.
+
  
 Postcondition:
-* The recipient encounters an error while sending the request.
+* The user who receives food encounters an error while sending the request.
  
-1. The recipient attempts to select and send a request for specific food items.
-
-2. If the system encounters an issue (e.g., network problem, incomplete request), it prompts the recipient with an error message.
-
-3. The recipient reviews and rectifies the issue causing the error, then re-attempts to send the request to the donor.
+1. The user who receives food attempts to select and send a request for specific food items.
+2. If the system encounters an issue (e.g., network problem, incomplete request), it prompts the user who receives food with an error message.
+3. The user who receives food reviews and rectifies the issue causing the error, then re-attempts to send the request to the user who donates food.
 
 ### 4.1.9. Purchase Food Item
 <img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/75a594a6-8d81-40b9-807d-e83a68e24cdc"  />
@@ -506,11 +528,13 @@ Postcondition:
 
 Use Case Number: UC9
 
-Actor: Buyer
+Actor: User
 
-Overview: The Making a Purchase use case allows buyers to select surplus food items listed by businesses, add them to a cart, confirm the purchase, and process the payment for the selected items. The use case involves browsing through available food listings, adding items to the cart, confirming the purchase, and initiating the payment process through the platform's payment gateway.
+Overview: The Making a Purchase use case allows the user who receives food to select surplus food items listed by businesses, add them to a cart, confirm the purchase, and process the payment for the selected items.
+The use case involves browsing through available food listings, adding items to the cart, confirming the purchase, and initiating the payment process through the platform's payment gateway.
 
-Related Use Cases:UC2
+
+Related Use Cases: UC2
 
 Typical Flow Description:
 
