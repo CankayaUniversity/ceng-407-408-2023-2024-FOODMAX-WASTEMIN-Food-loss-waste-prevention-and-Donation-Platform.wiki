@@ -50,16 +50,7 @@ With FOODMAX-WASTEMIN, we aspire to create a future where surplus food becomes a
 ## 2. 2. User Characteristic
 * Administrator and Technical Support Staff: These individuals wear dual hats, serving as Administrators. Guiding stewards overseeing system integrity and tech enablers resolving issues, are the force behind our platform's excellence. Their combined efforts create a reliable, user-friendly space, ensuring a trustworthy environment for seamless user contributions.
 
-* General User: Conscientious and environmentally aware individual who actively contributes to the platform's mission of minimizing food waste. 
-This user is committed to making a positive impact by adopting a two-fold approach: purchasing on-sale items and making donations. 
-
-* Food Provider: Food Providers, including farmers, manufacturers, food service companies, retailers, and donors. Farmers supply fresh, locally sourced produce, while manufacturers and food service companies offer culinary diversity. Retailers bring accessible variety and contribute generously to address food insecurity. Together, they form a dynamic ecosystem, submitting listings that not only provide users with diverse choices but also align with our mission to minimize food waste and foster a sustainable, community-driven approach to food consumption.
-
-* Volunteer: These users generously contribute their time to participate in crucial food distribution and collection efforts. Their commitment ensures surplus food reaches those in need, making them pivotal in our mission to minimize food waste and create a compassionate and interconnected community.
-
-* Donor: Donors play a philanthropic role by contributing surplus or excess food items to those in need. Whether it's unsold goods, close-to-expiration products, or generous donations, their listings help address food insecurity and promote a sense of social responsibility. Donors embody the platform's mission to minimize food waste and make a positive impact on communities.
-
-* Recipients: These individuals, families, and organizations receive nourishment through surplus food donations facilitated by our dedicated Food Providers and Volunteers. By embracing the support of the community, recipients play an essential role in the shared mission of minimizing food waste.
+* General User: Conscientious and environmentally aware individual who actively contributes to the platform's mission of minimizing food waste. These individuals can buy food, sell food, donate food, procure donated food, and be volunteers. Volunteers generously contribute their time to participate in crucial food distribution and collection efforts. 
 
 
 # 3. Requirements Specification
@@ -109,12 +100,14 @@ Donors (farmers, manufacturers, food service companies, retailers) shall have se
 Users shall set preferences and dietary restrictions in their profiles.
 
 * Food Posting:
-Food providers shall post information on available food, including quantity, geolocation, distance, shelf life, and expiration date.
-Donors shall specify if the food is available for donation at a supermarket through the "askıda" food feature.
+Users who provide food can post information on available food, including quantity, geolocation, distance, shelf life, and expiration date.
+Users who donate food can specify if the food is available for donation at a supermarket through the "askıda" food feature.
+
 
 * Search and Filter:
-Recipients could search for available food based on type, location, quantity, and dietary preferences.
-Users shall filter food donations by type, location, quantity, or dietary preferences.
+Users who receive food can search for available food based on type, location, quantity, and dietary preferences.
+Users can filter food donations by type, location, quantity, or dietary preferences
+
 
 * Notifications:
 Users shall receive notifications about new food donations, reservation confirmations, and reminders for pick-up.
@@ -129,7 +122,7 @@ Food providers provide information on food safety guidelines and expiration date
 Implement a rewards system to incentivize consistent food donors or businesses.
 
 * Volunteering Options:
-Users could volunteer for food distribution or collection efforts.
+Users can volunteer for food distribution or collection efforts.
 
 * Admin Dashboard:
 Admin could view reports, insights, and analytics on food donations and utilization.
@@ -166,7 +159,8 @@ The system should be easy to maintain and update.
 ### 4.1.1 Register
 
 
-<img width="468" height="200" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/aeccdcc5-6d2e-4394-8742-b28e0f62d072" />
+<img width="468" height="200" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/92c6c0ea-aa4a-4dac-8cd6-bce754a32d5a" />
+
 
 Actor: User
 
@@ -205,7 +199,8 @@ Alternative Flow Description(Secondary Scenario):
 
 
 ### 4.1.2. Login
-<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/e2a53160-c99d-45d7-a92a-e10059fb3556" />
+<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/b0f8517f-8928-4233-a66d-7da0f3ff6636" />
+
 
 Actor: User
 Use Case Number: UC2
@@ -244,7 +239,7 @@ Postcondition:
 
 
 ### 4.1.3. Posting the Food
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/562c8fb8-6d36-430c-8046-ce5d41300461)
+<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/e1ca4fe2-fd07-4d99-9645-9845079aa039" />
 
 Actor: Food Provider (e.g., Farmer, Manufacturer, Retailer)
 Use Case Number: UC3
@@ -300,7 +295,8 @@ Postcondition:
 9. The Food information is published on the platform and becomes visible to potential buyers if the information is valid.
 
 ### 4.1.4. Update Post
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/305b0764-c88c-4deb-8347-e6d98c2b5e0a)
+<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/efb14641-e897-4e66-9e65-c580242c4f74" />
+
 
 Actor: Food Provider (e.g., Farmer, Manufacturer, Retailer)
 
@@ -342,7 +338,9 @@ Postcondition:
 5. If the update details are now valid, the Food Provider proceeds with the posting food information process. If not, the corrective loop continues until valid update details are provided.
 
 ### 4.1.5. Post Rate or Comment
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/7789d1f4-ab48-41fa-b16f-bd50a262442c)
+
+<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/a50b9ee0-5f6e-40c3-a1ea-10013c28ec2d" />
+
 
 Overview: This use case enables users to provide feedback on food providers and recipients through a rating system and comments. This feature enhances the community engagement aspect of the platform, allowing users to share their experiences and contribute to the reputation of donors and recipients.
 
@@ -397,7 +395,9 @@ Postcondition
 8. The system updates the average rating for the food provider or recipient.
 
 ### 4.1.6. Provide Volunteering Action
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/3ff39d91-cc5f-4860-91b1-30c67e217dc2)
+<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/fdf2c37d-ff73-41de-93be-8e7e5cba90a8" />
+
+
 
 Actor: Volunteer
 
@@ -419,7 +419,10 @@ Postcondition:
 3. Users get confirmation.
 
 ### 4.1.7. Input Food Items
-<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/110233716/1bfe99a8-19d0-444e-a8fc-5823f069da8f" />
+<img width="468" height="200" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/176554f4-0b1b-461f-bc18-f3b9c1f683ab" />
+
+
+
 
 Use Case Number: UC7
 
@@ -459,7 +462,7 @@ Postcondition:
 
 
 ### 4.1.8. Select Food Items
-<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/110233716/a2030f4e-730e-47d1-9501-564384d82aaf" />
+<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/919ab079-130c-477c-bc31-f923e8d1d74e" />
 
 Use Case Number: UC8
 
@@ -498,7 +501,8 @@ Postcondition:
 3. The recipient reviews and rectifies the issue causing the error, then re-attempts to send the request to the donor.
 
 ### 4.1.9. Purchase Food Item
-<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/110233716/975eb303-aca0-44fc-8676-b147375f7ef8"  />
+<img width="468" height="288" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/75a594a6-8d81-40b9-807d-e83a68e24cdc"  />
+
 
 Use Case Number: UC9
 
