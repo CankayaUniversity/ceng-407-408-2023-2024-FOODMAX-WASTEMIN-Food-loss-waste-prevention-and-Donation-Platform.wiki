@@ -291,7 +291,9 @@ Priority: Moderate
 ### 3. Posting the Food 
 ### 4. Update Post
 ### 5. Post Rate or Comment
+![Activity diagram (2)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/108717513/7e190ab5-b95b-4c0a-9124-49947c2e9b36)
 ### 6. Provide Volunteering
+![Activity diagram (3)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/108717513/4a5aa9c6-9f5e-4a5c-ae7d-69a302457b62)
 ### 7. Input Food Items
 ### 8. Select Food Items
 ### 9. Purchase Food Items
