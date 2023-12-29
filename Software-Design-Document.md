@@ -168,20 +168,20 @@ Updates are applied to the food product, and the listing is successfully publish
 Priority:
 Moderate
 ### 5. Post Rate or Comment
-Summary: This system is used by users, users can comment and rate food listings and food providers. In addition to this we can edit or delete comments.
-Actor: Participant 
-Precondition: User must run the program and  be logged in to the system.   
+Summary: This system is used by user, users can comment and rate food listings and food providers. In addition to this we can edit or delete comments.
+Actor: Participant, admin  
+Precondition: User must run the program, be logged in to the system.   
   
 Basic Sequence:  
 Users must be logged in to the system.  
 Users shall choose the food listing or food provider.  
 Users can rate the food listing or food provider by inputting a value.  
-Users can comment on the food listing or food provider by inputting a string value.
-Users can edit or delete the comment.
+Users can comment on the food listing or food provider by inputting a value.
+Users can edit the comment.
   
 Exception: Database connection can be failed. 
-Post Conditions: Rating or comment is constructed.  
-Priority: Low
+ Post Conditions: None   
+Priority: Low 
 ### 6. Provide Volunteering Action
 Summary: This system is used by user, recipient
 Actor: Participant, admin  
@@ -289,7 +289,9 @@ Priority: Moderate
 ### 1. Register 
 ### 2. Login
 ### 3. Posting the Food 
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/134106153/b86fe2ce-6e64-4e8a-ac8e-74f6bd6fd21a)
 ### 4. Update Post
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/134106153/0fbb1f74-399a-46d9-9001-fa54ea819d4f)
 ### 5. Post Rate or Comment
 ![Activity diagram (2)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/108717513/7e190ab5-b95b-4c0a-9124-49947c2e9b36)
 ### 6. Provide Volunteering
