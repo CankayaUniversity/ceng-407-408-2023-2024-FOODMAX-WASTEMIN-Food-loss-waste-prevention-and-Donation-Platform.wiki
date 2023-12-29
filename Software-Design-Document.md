@@ -6,6 +6,8 @@ The Food-Sharing Platform seeks to establish a digital ecosystem that is inclusi
 Our platform aims to close the gap between surplus food and hunger. This gap is what motivates us. Through the use of technology and community involvement, we want to turn extra food into a source of nutrition for people who are less fortunate. Our mission is driven by the desire to reduce food waste and give sustenance in order to promote a more just and sustainable future.
 # System Design
 ## Class Diagram   
+![UML class (2)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/108717513/07638b55-f900-4804-8e03-08e005c3f8ac)
+
 # Architecture Design of Simulation 
 1. Register 
 2. Login
