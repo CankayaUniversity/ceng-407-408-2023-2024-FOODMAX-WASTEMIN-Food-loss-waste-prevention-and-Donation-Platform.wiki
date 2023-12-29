@@ -10,6 +10,25 @@ Our platform aims to close the gap between surplus food and hunger. This gap is 
 
 # Architecture Design of Simulation 
 ### 1. Register 
+Summary: This system delineates the process by which a user registration to the platform for using the system features.
+
+Actor: User
+
+Precondition: The user must run the program.
+
+Basic Sequence:
+
+Prompt to Register:
+To register in the system, the user enters e-mail, name, surname, password, location, preferences, dietary restrictions, language, and user type.
+	Validate Information:
+The system verifies the entered information and confirms if the match is valid. Thus, the user is logged in to the system
+Exception:
+	Validation Error:
+Errors may occur in the login process if the information entered during the login process consists of invalid characters or if it attempts to register an already existing account. Due to these errors, the user cannot log in to the system.
+
+Post Conditions: The user has successfully registered in the system.
+
+Priority: High
 ### 2. Login
 ### 3. Posting the Food
 Summary:
