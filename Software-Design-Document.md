@@ -168,20 +168,20 @@ Updates are applied to the food product, and the listing is successfully publish
 Priority:
 Moderate
 ### 5. Post Rate or Comment
-Summary: This system is used by user, users can comment and rate food listings and food providers. In addition to this we can edit or delete comments.
-Actor: Participant, admin  
-Precondition: User must run the program, be logged in to the system.   
+Summary: This system is used by users, users can comment and rate food listings and food providers. In addition to this we can edit or delete comments.
+Actor: Participant 
+Precondition: User must run the program and  be logged in to the system.   
   
 Basic Sequence:  
 Users must be logged in to the system.  
 Users shall choose the food listing or food provider.  
 Users can rate the food listing or food provider by inputting a value.  
-Users can comment on the food listing or food provider by inputting a value.
-Users can edit the comment.
+Users can comment on the food listing or food provider by inputting a string value.
+Users can edit or delete the comment.
   
 Exception: Database connection can be failed. 
- Post Conditions: None   
-Priority: Low 
+Post Conditions: Rating or comment is constructed.  
+Priority: Low
 ### 6. Provide Volunteering Action
 Summary: This system is used by user, recipient
 Actor: Participant, admin  
