@@ -303,3 +303,14 @@ Priority: Moderate
 ![purchaseFoodItem](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/110233716/c4becf91-2617-4d6f-a986-96d104608bca)
 ## System Interface
 
+![Home Page - 1'](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/c845016d-8fcc-4024-a962-fef28f94b1fa)
+![Home Page - 2'](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/7d7603b0-fac9-4c41-8565-726684c0fb48)
+![Home Page - 3'](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/d1671640-c7e3-4357-92df-96c2ca652655)
+![Register](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/1d44135b-5527-402e-917c-5f590a6f6656)
+![Login](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/d3999ecc-36fd-4fbc-b951-3bee94c4ae0d)
+![Donation](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/94cf2452-9b00-4fcf-a752-4a99264a0c6c)
+![Donations to pick up - Reserve](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/96614a6e-11d2-4d50-81c2-a2bc3e926037)
+![Reservation confirmed](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/b012d92a-f753-4bb2-b31e-3251b92e5941)
+![Donation post](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/ed80d358-d288-4a13-b2bc-fc901d51c7b3)
+![Main](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/c00b2f78-afac-46bd-b599-019d07805c5c)
+
