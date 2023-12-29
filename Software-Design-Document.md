@@ -296,7 +296,10 @@ Priority: Moderate
 ### 6. Provide Volunteering
 ![Activity diagram (3)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/108717513/4a5aa9c6-9f5e-4a5c-ae7d-69a302457b62)
 ### 7. Input Food Items
+![InputFood](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/110233716/3961dc45-4ef8-48cc-b1c9-25cd8dc4c56c)
 ### 8. Select Food Items
+![SelectFood](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/110233716/a09ff2fc-e1ef-4d21-8c83-a26a34d3a6da)
 ### 9. Purchase Food Items
+![purchaseFoodItem](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/110233716/c4becf91-2617-4d6f-a986-96d104608bca)
 ## System Interface
 
