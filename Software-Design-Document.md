@@ -9,9 +9,9 @@ Our platform aims to close the gap between surplus food and hunger. This gap is 
 ![UML class (2)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/108717513/07638b55-f900-4804-8e03-08e005c3f8ac)
 
 # Architecture Design of Simulation 
-1. Register 
-2. Login
-3. Posting the Food 
+### 1. Register 
+### 2. Login
+### 3. Posting the Food
 Summary:
 This system delineates the step-by-step process by which a Food Provider posts information about available food on the platform.
 
@@ -79,7 +79,7 @@ Users (Recipients) can search for and find this listing based on their preferenc
 
 Priority:
 Moderate
-4. Update Post
+### 4. Update Post
 Summary:
 This system illustrates the process of Food Providers applying updates to food items listed during the posting process, allowing them to attract potential buyers with up-to-date features.
 
@@ -148,7 +148,7 @@ Updates are applied to the food product, and the listing is successfully publish
 
 Priority:
 Moderate
-5. Post Rate or Comment
+### 5. Post Rate or Comment
 Summary: This system is used by user, users can comment and rate food listings and food providers. In addition to this we can edit or delete comments.
 Actor: Participant, admin  
 Precondition: User must run the program, be logged in to the system.   
@@ -163,7 +163,7 @@ Users can edit the comment.
 Exception: Database connection can be failed. 
  Post Conditions: None   
 Priority: Low 
-6. Provide Volunteering Action
+### 6. Provide Volunteering Action
 Summary: This system is used by user, recipient
 Actor: Participant, admin  
 Precondition: User must run the program, be logged in to the system.   
@@ -178,7 +178,7 @@ Users can edit the comment.
 Exception: Database connection can be failed. 
  Post Conditions: None   
 Priority: Low 
-7. Input Food Items
+### 7. Input Food Items
 Summary: This system enables donors and administrators to manage surplus food listings. Donors can add new surplus food items for donation, while administrators oversee and maintain the listings.
 
 Actor: Donor, Administrator
@@ -205,7 +205,7 @@ Post Conditions:
 - Successful addition of surplus food items to the platform's available donations or resolution of errors during the listing process.
 
 Priority: Moderate
-8. Select Food Items
+### 8. Select Food Items
 Summary: This functionality allows recipients and donors to interact in the process of selecting and requesting surplus food items available for donation.
 
 Actor: Recipient, Donor
@@ -234,7 +234,7 @@ Post Conditions:
 - Resolution of any encountered errors during the request submission process.
 
 Priority: Moderate
-9. Purchase Food Items
+### 9. Purchase Food Items
 Summary: The Making a Purchase use case facilitates the process for buyers to browse, select, confirm, and purchase surplus food items listed by businesses via the food-sharing platform.
 
 Actor: Buyer
@@ -267,14 +267,14 @@ Post Conditions:
 
 Priority: Moderate
 ## Activity Diagram
-1. Register 
-2. Login
-3. Posting the Food 
-4. Update Post
-5. Post Rate or Comment
-6. Provide Volunteering
-7. Input Food Items
-8. Select Food Items
-9. Purchase Food Items
+### 1. Register 
+### 2. Login
+### 3. Posting the Food 
+### 4. Update Post
+### 5. Post Rate or Comment
+### 6. Provide Volunteering
+### 7. Input Food Items
+### 8. Select Food Items
+### 9. Purchase Food Items
 
 
