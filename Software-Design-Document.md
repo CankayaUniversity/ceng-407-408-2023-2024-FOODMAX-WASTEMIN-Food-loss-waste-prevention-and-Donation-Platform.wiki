@@ -183,18 +183,17 @@ Exception: Database connection can be failed.
  Post Conditions: None   
 Priority: Low 
 ### 6. Provide Volunteering Action
-Summary: This system is used by user, recipient
-Actor: Participant, admin  
-Precondition: User must run the program, be logged in to the system.   
+Summary: This system is used by users to make volunteering posts available for users.
+Actor: User
+Precondition: User must run the program, be logged in to the system, there should be available volunteering events.
   
 Basic Sequence:  
 Users must be logged in to the system.  
-Users shall choose the food listing or food provider.  
-Users can rate the food listing or food provider by inputting a value.  
-Users can comment on the food listing or food provider by inputting a value.
-Users can edit the comment.
+Users see a list of available volunteer events.  
+Users choose the event they want to provide volunteering to.
+Users apply to the volunteering event.
   
-Exception: Database connection can be failed. 
+Exception: Database connection can be failed. The volunteering event may have got unavailable.
  Post Conditions: None   
 Priority: Low 
 ### 7. Input Food Items
