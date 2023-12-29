@@ -267,12 +267,12 @@ Priority: Moderate
 ## Activity Diagram
 1. Register 
 2. Login
-3.
-4.
-5.
-6.
-7.
-8.
-9.
+3. Posting the Food 
+4. Update Post
+5. Post Rate or Comment
+6. Provide Volunteering
+7. Input Food Items
+8. Select Food Items
+9. Purchase Food Items
 
 
