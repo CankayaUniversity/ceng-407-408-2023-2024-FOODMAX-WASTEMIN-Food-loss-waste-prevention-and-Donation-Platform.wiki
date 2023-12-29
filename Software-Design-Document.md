@@ -6,5 +6,273 @@ The Food-Sharing Platform seeks to establish a digital ecosystem that is inclusi
 Our platform aims to close the gap between surplus food and hunger. This gap is what motivates us. Through the use of technology and community involvement, we want to turn extra food into a source of nutrition for people who are less fortunate. Our mission is driven by the desire to reduce food waste and give sustenance in order to promote a more just and sustainable future.
 # System Design
 ## Class Diagram   
+# Architecture Design of Simulation 
+1. Register 
+2. Login
+3. Posting the Food 
+Summary:
+This system delineates the step-by-step process by which a Food Provider posts information about available food on the platform.
+
+Actor:
+Food Provider (e.g., Farmer, Manufacturer, Retailer)
+
+Precondition:
+The Food Provider is logged into the system (UC1) and has access to the "Posting the food information" feature.
+
+Basic Sequence:
+
+Start Posting Process:
+Initiates the process of posting food information.
+
+Display Posting Form:
+The system displays the form for posting food information.
+
+Navigate to Posting Section:
+Food Provider navigates to the dedicated "Posting the food information" section.
+
+Input Food Information:
+Food Provider inputs essential details about the available food:
+Type of food.
+Quantity available.
+Geolocation or location.
+Shelf life and expiration date.
+Food safety guidelines and handling instructions.
+Sale or "askıda" donation availability.
+
+Provide Details:
+Additional details may be provided, such as discount information (if applicable).
+
+Validate Information:
+The system validates the entered information.
+If information is valid, proceed to 7.
+If there is an error, go to [Error Handling].
+
+Post Food Information:
+The validated food information is posted on the platform.
+
+End Process:
+The posting process concludes.
+
+Alternative Sequence (Error Handling):
+
+Validate Information:
+The system validates the entered information.
+If information is valid, proceed to 7.
+If there is an error, go to [Error Handling].
+
+Handle Error:
+The system manages the error, e.g., displaying an error message.
+
+Return to Input:
+Food Provider returns to step 4 (Input Food Information) to correct errors.
+Exception:
+
+System Error:
+System errors may occur, such as unavailability of selected items or processing failures.
+These errors could prevent successful completion of the posting process.
+
+Post Conditions:
+The posted food information is visible on the platform for potential recipients.
+Users (Recipients) can search for and find this listing based on their preferences and needs.
+
+Priority:
+Moderate
+4. Update Post
+Summary:
+This system illustrates the process of Food Providers applying updates to food items listed during the posting process, allowing them to attract potential buyers with up-to-date features.
+
+Actor:
+Food Provider (e.g., Farmer, Manufacturer, Retailer)
+
+Precondition:
+The Food Provider is logged into the system and has accessed the "Update Post" feature during the food information posting process.
+
+
+Basic Sequence:
+
+Prompt to Supply Update Details:
+The system prompts the Food Provider to supply update details during the food information posting process.
+
+Decision to Apply Updates:
+The Food Provider decides to apply updates to the listed food item.
+
+Guide to Enter Update Details:
+The system guides the Food Provider to enter the update details.
+
+Provide Update Details:
+The Food Provider provides the required update details.
+
+Validate Update Information:
+The system validates the entered update information.
+
+Apply Update (If Valid):
+If the update details are valid, the system applies the update to the listed food item.
+
+Complete Remaining Steps:
+The Food Provider completes the remaining steps of the food information posting process as outlined in UC3 (Posting the food information).
+
+Verify Information and Post:
+The system verifies all entered information, including the updates, and if everything is valid, the listing is successfully posted on the platform.
+
+Alternative Flow Description (Secondary Scenario):
+
+Invalid Update Details:
+If the entered update details are incomplete or invalid, the system provides an error message.
+
+Correct Errors in Update Information:
+The Food Provider is directed to correct the errors in the update information.
+
+
+Revise Update Details:The Food Provider revises the update details.
+
+Re-validate Update Information:
+The system re-validates the corrected update information.
+
+
+Proceed or Continue Correction Loop:
+If the update details are now valid, the Food Provider proceeds with the posting food information process.
+If not, the corrective loop continues until valid update details are provided.
+
+Exception:
+
+System Error:
+System errors may occur, such as unavailability of selected items or processing failures during the update process.
+These errors could impede the successful completion of the update post process.
+
+
+
+Post Conditions:
+Updates are applied to the food product, and the listing is successfully published on the platform.
+
+Priority:
+Moderate
+5. Post Rate or Comment
+Summary: This system is used by user, users can comment and rate food listings and food providers. In addition to this we can edit or delete comments.
+Actor: Participant, admin  
+Precondition: User must run the program, be logged in to the system.   
   
+Basic Sequence:  
+Users must be logged in to the system.  
+Users shall choose the food listing or food provider.  
+Users can rate the food listing or food provider by inputting a value.  
+Users can comment on the food listing or food provider by inputting a value.
+Users can edit the comment.
+  
+Exception: Database connection can be failed. 
+ Post Conditions: None   
+Priority: Low 
+6. Provide Volunteering Action
+Summary: This system is used by user, recipient
+Actor: Participant, admin  
+Precondition: User must run the program, be logged in to the system.   
+  
+Basic Sequence:  
+Users must be logged in to the system.  
+Users shall choose the food listing or food provider.  
+Users can rate the food listing or food provider by inputting a value.  
+Users can comment on the food listing or food provider by inputting a value.
+Users can edit the comment.
+  
+Exception: Database connection can be failed. 
+ Post Conditions: None   
+Priority: Low 
+7. Input Food Items
+Summary: This system enables donors and administrators to manage surplus food listings. Donors can add new surplus food items for donation, while administrators oversee and maintain the listings.
+
+Actor: Donor, Administrator
+
+Precondition: The user must be logged into the food-sharing platform.
+
+Basic Sequence:  
+1. Donor Actions:
+   - Donors access the platform's donation section to add new surplus food listings.
+   - Details such as food type, quantity, location, and expiration date are entered for the items.
+   - The system adds the new food listings to the platform's available donations.
+
+2. Alternative Sequence (Error Handling):
+   - If an error occurs during the listing process (e.g., technical issue, incomplete information), the system prompts the donor with an error message.
+   - The donor reviews and rectifies the issue causing the error, reattempting to list the food items.
+
+3. Administrator Actions:
+   - Administrators oversee the listing process, ensuring the accuracy and integrity of the listings.
+
+Exception:
+- Database connectivity issues may occur, leading to a failure in listing or updating food items.
+
+Post Conditions:
+- Successful addition of surplus food items to the platform's available donations or resolution of errors during the listing process.
+
+Priority: Moderate
+8. Select Food Items
+Summary: This functionality allows recipients and donors to interact in the process of selecting and requesting surplus food items available for donation.
+
+Actor: Recipient, Donor
+
+Precondition: The recipient must be logged into the food-sharing platform and actively seeking available food items for donation.
+
+Basic Sequence:  
+1. Recipient Actions:
+   - The recipient explores available surplus food listings posted by donors on the platform.
+   - Specific food items meeting their requirements are selected.
+   - A request is sent by the recipient to the donor for the selected items.
+
+2. System Notification:
+   - The system generates and dispatches a notification to the respective donor, informing them of the recipient's request for specific surplus food items.
+
+Alternative Sequence (Error Handling):
+1. Recipient Actions (Error Handling):
+   - In case of an encountered error while sending the request (e.g., network issue, incomplete request), the system notifies the recipient with an error message.
+   - The recipient reviews and rectifies any issues causing the error, then re-attempts to send the request to the donor.
+
+Exception:
+- System errors may occur, such as network issues or incomplete requests, leading to a failure in sending the recipient's request to the donor.
+
+Post Conditions:
+- Successful submission of the recipient's request to the donor for specific surplus food items.
+- Resolution of any encountered errors during the request submission process.
+
+Priority: Moderate
+9. Purchase Food Items
+Summary: The Making a Purchase use case facilitates the process for buyers to browse, select, confirm, and purchase surplus food items listed by businesses via the food-sharing platform.
+
+Actor: Buyer
+
+Precondition: The buyer must be logged into the food-sharing platform and have selected surplus food items for purchase.
+
+Basic Sequence:  
+1. User Actions:
+   - The system displays available surplus food listings from businesses to the buyer.
+   - The buyer selects specific surplus food items and adds them to their cart for purchase.
+   - Proceeding to the checkout page, the buyer reviews and confirms the purchase.
+
+2. System Processes:
+   - Availability and stock of selected items are verified by the system.
+   - The platform's payment gateway initiates payment processing for the selected items.
+   - Upon successful payment confirmation, the purchased items are recorded in the buyer's purchase history.
+   - A confirmation of the completed purchase is sent to the buyer.
+
+Alternative Sequence (Error Handling):
+1. User Actions (Error Handling):
+   - If an error occurs, such as unavailability or stock depletion of selected items, the system notifies the buyer with an error message.
+   - Buyers are prompted to review and remove the unavailable items from their cart.
+
+Exception:
+- System errors may occur, such as unavailability of selected items or payment processing failures, leading to errors in completing the purchase.
+
+Post Conditions:
+- Successful processing and confirmation of the purchased items, recorded in the buyer's purchase history.
+- Resolution of any encountered errors during the purchase process.
+
+Priority: Moderate
+## Activity Diagram
+1. Register 
+2. Login
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
 
