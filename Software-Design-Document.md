@@ -35,7 +35,7 @@ Summary:
 This system delineates the step-by-step process by which a Food Provider posts information about available food on the platform.
 
 Actor:
-Food Provider (e.g., Farmer, Manufacturer, Retailer)
+Food Provider 
 
 Precondition:
 The Food Provider is logged into the system (UC1) and has access to the "Posting the food information" feature.
@@ -103,7 +103,7 @@ Summary:
 This system illustrates the process of Food Providers applying updates to food items listed during the posting process, allowing them to attract potential buyers with up-to-date features.
 
 Actor:
-Food Provider (e.g., Farmer, Manufacturer, Retailer)
+Food Provider 
 
 Precondition:
 The Food Provider is logged into the system and has accessed the "Update Post" feature during the food information posting process.
@@ -169,7 +169,7 @@ Priority:
 Moderate
 ### 5. Post Rate or Comment
 Summary: This system is used by user, users can comment and rate food listings and food providers. In addition to this we can edit or delete comments.
-Actor: Participant, admin  
+Actor: User
 Precondition: User must run the program, be logged in to the system.   
   
 Basic Sequence:  
