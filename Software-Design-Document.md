@@ -18,10 +18,12 @@ Precondition: The user must run the program.
 
 Basic Sequence:
 
-Prompt to Register:
-To register in the system, the user enters e-mail, name, surname, password, location, preferences, dietary restrictions, language, and user type.
-	Validate Information:
-The system verifies the entered information and confirms if the match is valid. Thus, the user is logged in to the system
+Prompt to Register: To register in the system, the user must create an account and provide e-mail, name, surname, password, location, preferences, dietary restrictions, language, and user type information.
+
+Validate Information: The system verifies the entered information and confirms if the match is valid. Thus, the user is logged in to the system.
+
+Proceed or Continue Correction Loop: The user can enter the system if the account details are now valid. If not, the corrective loop continues until valid information is provided
+
 Exception:
 	Validation Error:
 Errors may occur in the login process if the information entered during the login process consists of invalid characters or if it attempts to register an already existing account. Due to these errors, the user cannot log in to the system.
@@ -29,7 +31,32 @@ Errors may occur in the login process if the information entered during the logi
 Post Conditions: The user has successfully registered in the system.
 
 Priority: High
+
 ### 2. Login
+Summary: This system delineates how a user login to the information system to connect and use the system features.
+
+Actor: User
+
+Precondition: The user must be enrolled in the system to log in.
+
+
+Basic Sequence:
+
+Prompt Information: To log into the system, the user enters an e-mail and password.
+	
+Validate Information: The system verifies the entered information and confirms whether the match is valid. The information provided must already be registered in the system for this to occur.
+
+Proceed or Continue Correction Loop: The user can enter the system if the account details are now valid. If not, the corrective loop continues until valid information is provided.
+
+Exception:
+	
+Validation Error:If the information entered during the login process does not match an account registered in the system, an error is observed in verifying the information. Due to these errors, the user cannot log in to the system.
+
+
+Post Conditions: The user has successfully logged in to the system.
+
+Priority: High
+
 ### 3. Posting the Food
 Summary:
 This system delineates the step-by-step process by which a Food Provider posts information about available food on the platform.
@@ -302,15 +329,22 @@ Priority: Moderate
 ### 9. Purchase Food Items
 ![purchaseFoodItem](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/110233716/c4becf91-2617-4d6f-a986-96d104608bca)
 ## System Interface
-
+### Start Page
 ![Home Page - 1'](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/c845016d-8fcc-4024-a962-fef28f94b1fa)
 ![Home Page - 2'](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/7d7603b0-fac9-4c41-8565-726684c0fb48)
 ![Home Page - 3'](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/d1671640-c7e3-4357-92df-96c2ca652655)
+### Register
 ![Register](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/1d44135b-5527-402e-917c-5f590a6f6656)
+### Login
 ![Login](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/d3999ecc-36fd-4fbc-b951-3bee94c4ae0d)
+### Home Page
+![Main](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/c00b2f78-afac-46bd-b599-019d07805c5c)
+### Donation Feed
 ![Donation](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/94cf2452-9b00-4fcf-a752-4a99264a0c6c)
 ![Donations to pick up - Reserve](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/96614a6e-11d2-4d50-81c2-a2bc3e926037)
+### Reservation Confirm Page
 ![Reservation confirmed](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/b012d92a-f753-4bb2-b31e-3251b92e5941)
+### Donation Post
 ![Donation post](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/ed80d358-d288-4a13-b2bc-fc901d51c7b3)
+### Select Location
 ![Select location](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/9c9c6630-3449-4479-98da-58e3a7648881)
-![Main](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/95955738/c00b2f78-afac-46bd-b599-019d07805c5c)
