@@ -312,8 +312,10 @@ Post Conditions:
 
 Priority: Moderate
 ## Activity Diagram
-### 1. Register 
+### 1. Register
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/6b06a08a-8ef3-4e1f-b56c-1140c288d060)
 ### 2. Login
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/62833425/9666f052-47fc-4313-8dbf-af2563787b89)
 ### 3. Posting the Food 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/134106153/b86fe2ce-6e64-4e8a-ac8e-74f6bd6fd21a)
 ### 4. Update Post
