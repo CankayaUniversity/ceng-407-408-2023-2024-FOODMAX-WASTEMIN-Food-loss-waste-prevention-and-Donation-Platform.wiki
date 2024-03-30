@@ -29,6 +29,8 @@ Food waste is a global problem, causing environmental harm and food insecurity. 
 
 * [CENG 407 Project Presentation]()
 
+* [CENG 408 Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/files/14813009/408_Test_Plan_Document.docx.pdf)
+
 ## Collaborators
 | Name & Surname | GitHub Link |
 | :---      | :---:    |
