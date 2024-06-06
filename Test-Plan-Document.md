@@ -208,6 +208,7 @@ To avoid duplication, confirm that the user's email address is typed correctly a
 ### 6.1.2. Test Cases
 Here list all the related test cases for this feature
 
+#### Form Validation (UR.FV)
 | TC ID    | Requirements | Priority | Scenario Description                                                                 |
 |----------|--------------|----------|--------------------------------------------------------------------------------------|
 | UR.FV.01 | 3.1.1        | H        | Attempt to submit the registration form without filling in any mandatory fields.     |
@@ -246,6 +247,8 @@ Test how the system handles various error scenarios during login attempts, such 
 
 ### 6.2.2. Test Cases
 Here list all the related test cases for this feature
+
+#### Username Validation (UL.UV)
 
 | TC ID    | Requirements | Priority | Scenario Description                                                                 |
 |----------|--------------|----------|--------------------------------------------------------------------------------------|
@@ -296,8 +299,208 @@ Ensure that users can upload images of the food items they are posting, and vali
 ### 6.3.2. Test Cases
 Here list all the related test cases for this feature
 
+#### Input Validation (FP.IV)
 | TC ID    | Requirements | Priority | Scenario Description                                                                 |
 |----------|--------------|----------|--------------------------------------------------------------------------------------|
 | FP.IV.01 | 3.3.1        | H        | Attempt to submit a food posting with blank required fields.                         |
 | FP.IV.02 | 3.3.1        | H        | Enter invalid characters (e.g., symbols) in the quantity field and verify if the system rejects the input. |
 | FP.IV.03 | 3.3.1        | M        | Try to input a past date as the expiration date and ensure the system prevents posting expired food. |
+
+### Geolocation Integration (FP.GI)
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|--------------------------------------------------------------------------------------|
+| FP.GI.01 | 3.3.2        | H        | Provide valid geolocation coordinates and verify if the system accurately displays the location on the map. |
+| FP.GI.02 | 3.3.2        | H        | Enter invalid geolocation coordinates and ensure the system handles the error gracefully, providing appropriate feedback to the user. |
+
+### Expiration Date Handling (FP.EDH)
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|--------------------------------------------------------------------------------------|
+| FP.EDH.01| 3.3.3        | H        | Post food with a future expiration date and verify that the listing is accepted.     |
+| FP.EDH.02| 3.3.3        | H        | Attempt to post food with an expired expiration date and ensure the system rejects the posting. |
+
+### Image Upload (FP.IU)
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|--------------------------------------------------------------------------------------|
+| FP.IU.01 | 3.3.4        | H        | Upload an image of the food item and verify that it is displayed correctly in the listing. |
+| FP.IU.02 | 3.3.4        | M        | Test uploading images of various file formats (e.g., JPEG, PNG) and sizes to ensure compatibility. |
+
+### 6.4. Update Food Post (UF)
+
+#### 6.4.1. Subfeatures to be tested
+
+#### 6.4.1.1. Field Validation (UF.FVA)
+Ensure that all fields for updating a food post are validated to prevent incorrect or malicious data entry.
+
+#### 6.4.1.2. Quantity Update (UF.QU)
+Verify that users can update the quantity of food available for donation or sale in a posted listing.
+
+#### 6.4.1.3. Expiration Date Update (UF.EDU)
+Test the functionality to update the expiration date of a food item in a posted listing.
+
+### 6.4.2. Test Cases
+Here list all the related test cases for this feature
+
+### Field Validation (UF.FVA)
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|--------------------------------------------------------------------------------------|
+| UF.FVA.01| 3.4.1        | H        | Attempt to update a food post with blank required fields and verify if the system rejects the submission. |
+| UF.FVA.02| 3.4.1        | H        | Enter invalid characters (e.g., symbols) in the quantity field during update and ensure the system prevents incorrect data entry. |
+| UF.FVA.03| 3.4.1        | M        | Try to update a food post with a past expiration date and verify that the system rejects the update. |
+
+### Quantity Update (UF.QU)
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|--------------------------------------------------------------------------------------|
+| UF.QU.01 | 3.4.2        | H        | Update the quantity of a food item in a posted listing and verify that the changes are reflected accurately. |
+
+### Expiration Date Update (UF.EDU)
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|--------------------------------------------------------------------------------------|
+| UF.EDU.01| 3.4.3        | H        | Modify the expiration date of a food item in a posted listing and ensure that the updated date is saved correctly. |
+
+### 6.5. Rating and Feedback (RF)
+
+#### 6.5.1. Subfeatures to be tested
+
+#### 6.5.1.1. Rating System (RF.RS)
+Ensure that users can rate other users (food providers or recipients) based on their experiences accurately.
+
+#### 6.5.1.2. Comment Submission (RF.CS)
+Test the functionality that allows users to submit feedback or comments along with their ratings.
+
+
+### 6.5.2. Test Cases
+Here list all the related test cases for this feature
+
+### Rating Display (RF.RS)
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|--------------------------------------------------------------------------------------|
+| RF.RS.01 | 3.5.1        | H        | User A rates User B with a valid rating (e.g., 4 out of 5 stars) and ensure that the rating is successfully recorded. |
+| RF.RS.02 | 3.5.1        | H        | Verify that users cannot submit ratings outside the allowed range (e.g., more than 5 stars) to ensure data integrity. |
+
+### Comment Submission (RF.CS)
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|--------------------------------------------------------------------------------------|
+| RF.CS.01 | 3.5.2        | H        | User A submits a comment along with a rating for User B's profile, ensuring that the comment is displayed accurately. |
+
+### 6.6. Food Item Selection (FS)
+
+#### 6.6.1. Subfeatures to be tested
+
+#### 6.6.1.1. Browsing Available Food Items (FS.BAF)
+Ensure users can browse through the list of available food items on the platform.
+
+#### 6.6.1.2. Filtering and Sorting Options (FS.FSO)
+Test the functionality that allows users to filter and sort food items based on criteria such as type, quantity, location, and dietary preferences.
+
+#### 6.6.1.3. Viewing Food Item Details (FS.VFD)
+Verify that users can view detailed information about individual food items, including description, quantity, expiration date, and donor information.
+
+### 6.6.2. Test Cases
+Here list all the related test cases for this feature
+
+### Browsing Available Food Items (FS.BAF)
+
+| TC ID     | Requirements | Priority | Scenario Description                                                                 |
+|-----------|--------------|----------|--------------------------------------------------------------------------------------|
+| FS.BAF.01 | 3.6.1        | H        | Navigate to the food items section and verify that all available food items are listed with relevant details. |
+
+### Filtering and Sorting Options (FS.FSO)
+
+| TC ID     | Requirements | Priority | Scenario Description                                                                 |
+|-----------|--------------|----------|--------------------------------------------------------------------------------------|
+| FS.FSO.01 | 3.6.2        | H        | Apply filters based on food type, quantity, location, and dietary preferences and verify that the displayed food items match the selected criteria. |
+| FS.FSO.02 | 3.6.2        | M        | Test sorting options such as quantity, and expiration date, and ensure that the food items are sorted correctly. |
+
+### Viewing Food Item Details (FS.VFD)
+
+| TC ID     | Requirements | Priority | Scenario Description                                                                 |
+|-----------|--------------|----------|--------------------------------------------------------------------------------------|
+| FS.VFD.01 | 3.6.3        | H        | Click on a food item to view its details and verify that all relevant information, including description, quantity, expiration date, and donor information, is displayed accurately. |
+| FS.VFD.02 | 3.6.3        | M        | Test the display of additional details such as food safety guidelines or handling instructions and ensure that it provides necessary information for users. |
+
+### 6.7. Purchase Food Item (PF)
+
+#### 6.7.1. Subfeatures to be tested
+
+#### 6.7.1.1. Browsing Available Food Items (PF.BAFI)
+Ensure users can browse through the list of available food items for purchase on the platform.
+
+#### 6.7.1.2. Adding Items to Cart (PF.AIC)
+Test the functionality that allows users to add food items to their cart for purchase.
+
+#### 6.7.1.3. Viewing Cart and Editing Items (PF.VCE)
+Verify that users can view their cart, remove items, or change quantities before proceeding to checkout.
+
+#### 6.7.1.4. Checkout Process (PF.CHP)
+Test the checkout process, including entering delivery details, selecting payment method, and confirming the order.
+
+### 6.7.2. Test Cases
+Here list all the related test cases for this feature
+
+### Browsing Available Food Items (PF.BAFI)
+
+| TC ID      | Requirements | Priority | Scenario Description                                                                 |
+|------------|--------------|----------|--------------------------------------------------------------------------------------|
+| PF.BAFI.01 | 3.7.1        | H        | Navigate to the food items section and verify that all available food items for purchase are listed with relevant details. |
+
+### Adding Items to Cart (PF.AIC)
+
+| TC ID      | Requirements | Priority | Scenario Description                                                                 |
+|------------|--------------|----------|--------------------------------------------------------------------------------------|
+| PF.AIC.01  | 3.7.2        | H        | Select a food item and add it to the cart, then verify that the item is successfully added and reflected in the cart. |
+| PF.AIC.02  | 3.7.2        | M        | Test adding multiple food items to the cart and ensure that all items are correctly displayed with their respective quantities. |
+
+### Viewing Cart and Editing Items (PF.VCE)
+
+| TC ID      | Requirements | Priority | Scenario Description                                                                 |
+|------------|--------------|----------|--------------------------------------------------------------------------------------|
+| PF.VCE.01  | 3.7.3        | H        | Navigate to the cart page, verify that all items added to the cart are displayed, and test the functionality to remove items or change quantities. |
+| PF.VCE.02  | 3.7.3        | M        | Edit the quantity of items in the cart and ensure that the total amount is updated accordingly. |
+
+### Checkout Process (PF.CHP)
+
+| TC ID      | Requirements | Priority | Scenario Description                                                                 |
+|------------|--------------|----------|--------------------------------------------------------------------------------------|
+| PF.CHP.01  | 3.7.4        | H        | Proceed to checkout from the cart page, enter valid delivery details, and verify that the checkout process completes successfully. |
+| PF.CHP.02  | 3.7.4        | M        | Test the checkout process with invalid or incomplete delivery details and verify that appropriate error messages are displayed, prompting the user to correct the information. |
+
+### Order History and Tracking (PF.OHT)
+
+| TC ID      | Requirements | Priority | Scenario Description                                                                 |
+|------------|--------------|----------|--------------------------------------------------------------------------------------|
+| PF.OHT.01  | 3.7.5        | H        | Navigate to the order history section and verify that all past orders are listed, along with relevant details such as order date, items purchased, and status. |
+| PF.OHT.02  | 3.7.5        | M        | Test the order tracking feature by selecting a past order and verifying that the status is updated accurately (e.g., "Processing," "Shipped," "Delivered"). |
+
+### 6.8. Recommendation System (RC)
+
+#### 6.8.1. Subfeatures to be tested
+
+#### 6.8.1.1. Input Handling
+Ensure that the system correctly captures user inputs related to allergy warning, food provider, description, price, and quantity.
+
+#### 6.8.1.2. Flask Interaction
+Validate that the system can successfully send requests to the Flask-server and retrieve recommendation data.
+
+#### 6.8.1.3. Recommendation Display
+Confirm that the retrieved recommendations are parsed and displayed accurately with all necessary details, such as title, allergy warning, date, description, expiry, food type, photos, price, and quantity.
+
+#### 6.8.1.4. Navigation to Purchase
+Verify that the "Buy" button functions correctly by navigating the user to the appropriate purchase screen with the correct parameters.
+
+### Recommendation System (RC.REC)
+
+| TC ID      | Requirements | Priority | Scenario Description                                                                 |
+|------------|--------------|----------|--------------------------------------------------------------------------------------|
+| RC.REC.01  | 3.8.1        | H        | Verify that the user can input allergy warning, food provider, description, price, and quantity. |
+| RC.REC.02  | 3.8.1        | H        | Verify that clicking the "RECOMMENDED FOR YOU" button sends a request to the Flask-server and retrieves recommendations. |
+| RC.REC.03  | 3.8.1        | H        | Verify that the recommendations are correctly parsed and displayed with all details including title, allergy warning, date, description, expiry, food type, photos, price, and quantity. |
+| RC.REC.04  | 3.8.1        | M        | Verify that the "Buy" button navigates the user to the "Buy" screen with the correct parameters. |
+
