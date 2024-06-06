@@ -193,3 +193,111 @@ The requirements that must be fulfilled for testing to be deemed successful and 
 
 [1] [github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/wiki/Project-Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/wiki/Project-Report), June 6, 2024
 
+## 6. TEST DESIGN SPECIFICATIONS
+
+### 6.1. User Registration (UR)
+
+#### 6.1.1. Subfeatures to be tested
+
+#### 6.1.1.1. User Registration Form Validation (UR.FV)
+Make sure that the user registration form's mandatory fields are correctly validated to avoid receiving incomplete or inaccurate data.
+
+#### 6.1.1.2. Email Address Validation (UR.EAV)
+To avoid duplication, confirm that the user's email address is typed correctly and does not already exist in the system.
+
+### 6.1.2. Test Cases
+Here list all the related test cases for this feature
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|--------------------------------------------------------------------------------------|
+| UR.FV.01 | 3.1.1        | H        | Attempt to submit the registration form without filling in any mandatory fields.     |
+| UR.FV.02 | 3.1.1        | H        | Enter an invalid email address format (e.g., missing '@' symbol or domain name) in the email field. |
+| UR.FV.03 | 3.1.1        | H        | Attempt to register with an email address that already exists in the system.         |
+| UR.FV.04 | 3.1.1        | H        | Enter a weak password that does not meet the specified criteria (e.g., too short or lacks special characters) in the password field. |
+| UR.FV.05 | 3.1.1        | H        | Enter a password in the password field and a different value in the confirm password field. |
+| UR.FV.06 | 3.1.1        | M        | Attempt to submit the registration form without accepting the terms and conditions.  |
+| UR.FV.07 | 3.1.1        | L        | Enter special characters (e.g., !@#$%) in the name and other fields.                 |
+
+
+#### Email Address Validation (UR.EAV)
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|--------------------------------------------------------------------------------------|
+| UR.EAV.01| 3.1.2        | H        | Enter an email address without the '@' symbol in the email field.                    |
+| UR.EAV.02| 3.1.2        | H        | Enter an email address without the domain name (e.g., '.com', '.org') in the email field. |
+| UR.EAV.03| 3.1.2        | H        | Enter an email address with invalid characters (e.g., spaces) in the email field.    |
+| UR.EAV.04| 3.1.2        | H        | Attempt to register with an email address that already exists in the system.         |
+
+### 6.2. User Login (UL)
+
+#### 6.2.1. Subfeatures to be tested
+
+#### 6.2.1.1. Username Validation (UL.UV)
+Ensure that the entered username follows the specified format and validation rules.
+
+#### 6.2.1.2. Password Validation (UL.PV)
+Verify that the entered password meets the required criteria for strength and security.
+
+#### 6.2.1.3. Login Authentication (UL.LA)
+Confirm that the system authenticates the user's credentials correctly for successful login.
+
+#### 6.2.1.4. Error Handling (UL.EH)
+Test how the system handles various error scenarios during login attempts, such as incorrect credentials or account lockout.
+
+### 6.2.2. Test Cases
+Here list all the related test cases for this feature
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|--------------------------------------------------------------------------------------|
+| UL.UV.01 | 3.2.1        | H        | Enter a valid username containing alphanumeric characters only.                      |
+| UL.UV.02 | 3.2.1        | H        | Attempt to enter a username containing special characters (e.g., !@#$%).             |
+| UL.UV.03 | 3.2.1        | M        | Attempt to enter a username with leading or trailing spaces                          |
+
+### Password Validation (UL.PV)
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|--------------------------------------------------------------------------------------|
+| UL.PV.01 | 3.2.2        | H        | Enter a strong password containing a mix of uppercase letters, lowercase letters, numbers, and special characters. |
+| UL.PV.02 | 3.2.2        | H        | Enter a weak password with fewer than 8 characters.                                 |
+| UL.PV.03 | 3.2.2        | H        | Attempt to enter a password containing only letters (no numbers or special characters). |
+
+### Login Authentication (UL.LA)
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|--------------------------------------------------------------------------------------|
+| UL.LA.01 | 3.2.3        | H        | Attempt to log in with valid username and password credentials.                      |
+| UL.LA.02 | 3.2.3        | H        | Try to log in with an invalid username and valid password.                           |
+| UL.LA.03 | 3.2.3        | H        | Log in with a valid username and an incorrect password.                              |
+
+### Error Handling (UL.EH)
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|--------------------------------------------------------------------------------------|
+| UL.EH.01 | 3.2.4        | H        | Attempt to log in with no username provided.                                         |
+| UL.EH.02 | 3.2.4        | H        | Try to log in with no password provided.                                             |
+| UL.EH.03 | 3.2.4        | H        | Attempt to log in with incorrect username and password combinations.                 |
+
+### 6.3. Food Posting (FP)
+
+#### 6.3.1. Subfeatures to be tested
+
+#### 6.3.1.1. Input Validation (FP.IV)
+Ensure that all input fields for posting food are validated to prevent incorrect or malicious data entry.
+
+#### 6.3.1.2. Geolocation Integration (FP.GI)
+Verify that the geolocation functionality accurately captures and displays the location where the food is available.
+
+#### 6.3.1.3. Expiration Date Handling (FP.EDH)
+Test how the system handles expiration dates, ensuring that expired food items cannot be posted and that users are reminded to update listings with approaching expiration dates.
+
+#### 6.3.1.4. Image Upload (FP.IU)
+Ensure that users can upload images of the food items they are posting, and validate that the images are displayed correctly on the platform.
+
+### 6.3.2. Test Cases
+Here list all the related test cases for this feature
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|--------------------------------------------------------------------------------------|
+| FP.IV.01 | 3.3.1        | H        | Attempt to submit a food posting with blank required fields.                         |
+| FP.IV.02 | 3.3.1        | H        | Enter invalid characters (e.g., symbols) in the quantity field and verify if the system rejects the input. |
+| FP.IV.03 | 3.3.1        | M        | Try to input a past date as the expiration date and ensure the system prevents posting expired food. |
