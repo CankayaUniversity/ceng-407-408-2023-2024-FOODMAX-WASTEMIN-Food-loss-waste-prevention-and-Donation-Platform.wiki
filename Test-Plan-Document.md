@@ -693,3 +693,706 @@ Verify that the "Buy" button functions correctly by navigating the user to the a
 | **Procedure** | [A01] Enter a username with leading or trailing spaces.                |
 |              | [V01] Verify that the username field trims the spaces and accepts the input without errors. |
 | **Cleanup** | None                                                                     |
+
+### 7.14. UL.PV.01
+
+| TC_ID       | UL.PV.01                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | Enter a strong password containing a mix of uppercase letters, lowercase letters, numbers, and special characters. |
+| **Requirements** | 3.2.2                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 5 Minutes                                                  |
+| **Dependency** | Password field on the login page.                                     |
+| **Setup** | Navigate to the login page.                                                |
+| **Procedure** | [A01] Enter a strong password meeting all complexity requirements.     |
+|              | [V01] Verify that the password is accepted without any errors.          |
+| **Cleanup** | None                                                                     |
+
+### 7.15. UL.PV.02
+
+| TC_ID       | UL.PV.02                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | Enter a weak password with fewer than 8 characters.                      |
+| **Requirements** | 3.2.2                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 5 Minutes                                                  |
+| **Dependency** | None                                                                   |
+| **Setup** | Navigate to the login page.                                                |
+| **Procedure** | [A01] Enter a weak password with fewer than 8 characters.              |
+|              | [V01] Verify that the password field rejects the input and displays an error message. |
+| **Cleanup** | None                                                                     |
+
+### 7.16. UL.PV.03
+
+| TC_ID       | UL.PV.03                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | Attempt to enter a password containing only letters (no numbers or special characters). |
+| **Requirements** | 3.2.2                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 5 Minutes                                                  |
+| **Dependency** | Password field on the login page.                                     |
+| **Setup** | Navigate to the login page.                                                |
+| **Procedure** | [A01] Enter a password containing only letters.                        |
+|              | [V01] Verify that the password field rejects the input and displays an error message. |
+| **Cleanup** | None                                                                     |
+
+### 7.17. UL.LA.01
+
+| TC_ID       | UL.LA.01                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | Attempt to log in with valid username and password credentials.          |
+| **Requirements** | 3.2.3                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 5 Minutes                                                  |
+| **Dependency** | Login page with username and password fields.                         |
+| **Setup** | Navigate to the login page.                                                |
+| **Procedure** | [A01] Enter valid username and password credentials.                   |
+|              | [V01] Verify successful login and access to the user dashboard.         |
+| **Cleanup** | None                                                                     |
+
+### 7.18. UL.LA.02
+
+| TC_ID       | UL.LA.02                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | Try to log in with an invalid username and valid password.               |
+| **Requirements** | 3.2.3                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 5 Minutes                                                  |
+| **Dependency** | Login page with username and password fields.                         |
+| **Setup** | Navigate to the login page.                                                |
+| **Procedure** | [A01] Enter an invalid username and a valid password.                  |
+|              | [V01] Verify that the login attempt fails and the system displays an error message. |
+| **Cleanup** | None                                                                     |
+
+### 7.19. UL.LA.03
+
+| TC_ID       | UL.LA.03                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | To verify that the system protects against SQL injection attacks in the username field. |
+| **Requirements** | 3.2.3                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 5 Minutes                                                  |
+| **Dependency** | Login page with username and password fields.                         |
+| **Setup** | Navigate to the login page.                                                |
+| **Procedure** | [A01] Enter a valid username and an incorrect password.                |
+|              | [V01] Verify that the login attempt fails and the system displays an error message. |
+| **Cleanup** | None                                                                     |
+
+### 7.20. UL.EH.01
+
+| TC_ID       | UL.EH.01                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | Attempt to log in with no username provided.                             |
+| **Requirements** | 3.2.4                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 5 Minutes                                                  |
+| **Dependency** | Login page with username and password fields.                         |
+| **Setup** | Navigate to the login page.                                                |
+| **Procedure** | [A01] Leave the username field blank.                                  |
+|              | [V01] Verify that the login attempt fails and the system prompts the user to enter a username. |
+| **Cleanup** | None                                                                     |
+
+### 7.21. UL.EH.02
+
+| TC_ID       | UL.EH.02                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | Try to log in with no password provided.                                 |
+| **Requirements** | 3.2.4                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 5 Minutes                                                  |
+| **Dependency** | None                                                                   |
+| **Setup** | Navigate to the login page.                                                |
+| **Procedure** | [A01] Enter a valid username but leave the password field blank.       |
+|              | [V01] Verify that the login attempt fails and the system prompts the user to enter a password. |
+| **Cleanup** | None                                                                     |
+
+### 7.22. UL.EH.03
+
+| TC_ID       | UL.EH.03                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | Attempt to log in with incorrect username and password combinations.     |
+| **Requirements** | 3.2.4                                                               |
+| **Priority** | Medium                                                                  |
+| **Estimated Time Needed** | 5 Minutes                                                  |
+| **Dependency** | Valid user account credentials.                                       |
+| **Setup** | Ensure valid user account credentials are available.                       |
+| **Procedure** | [A01] Enter incorrect username and password combinations.              |
+|              | [V01] Verify that the login attempt fails and the system displays an error message indicating invalid credentials. |
+| **Cleanup** | None                                                                     |
+
+### 7.23. FP.IV.01
+
+| TC_ID       | FP.IV.01                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | To ensure the system prevents submission of a food posting with blank required fields. |
+| **Requirements** | 3.3.1                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 10 Minutes                                                 |
+| **Dependency** | Food posting feature with input validation.                           |
+| **Setup** | Access the food posting form.                                              |
+| **Procedure** | [A01] Leave all required fields blank.                                  |
+|              | [A02] Submit the form.                                                  |
+|              | [V01] Verify that the system displays error messages indicating the required fields must be filled. |
+| **Cleanup** | None                                                                     |
+
+### 7.24. FP.IV.02
+
+| TC_ID       | FP.IV.02                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To verify that the system rejects input with invalid characters in the quantity field. |
+| **Requirements** | 3.3.1                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 5 Minutes                                                  |
+| **Dependency** | Food posting feature with input validation.                           |
+| **Setup** | Access the food posting form.                                              |
+| **Procedure** | [A01] Enter symbols (e.g., !@#$%) in the quantity field.               |
+|              | [A02] Submit the form.                                                  |
+|              | [V01] Verify that the system displays an error message indicating invalid input in the quantity field. |
+| **Cleanup** | None                                                                     |
+
+### 7.25. FP.IV.03
+
+| TC_ID       | FP.IV.03                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To ensure the system prevents posting expired food by rejecting past expiration dates. |
+| **Requirements** | 3.3.1                                                               |
+| **Priority** | Medium                                                                  |
+| **Estimated Time Needed** | 15 Minutes                                                 |
+| **Dependency** | Food posting feature with input validation.                           |
+| **Setup** | Access the food posting form.                                              |
+| **Procedure** | [A01] Enter a past date as the expiration date.                        |
+|              | [A02] Submit the form.                                                  |
+|              | [V01] Verify that the system displays an error message indicating that the expiration date must be in the future. |
+| **Cleanup** | None                                                                     |
+
+### 7.26. FP.GI.01
+
+| TC_ID       | FP.GI.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To verify if the system accurately displays the location on the map when provided with valid geolocation coordinates. |
+| **Requirements** | 3.3.2                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 20 Minutes                                                 |
+| **Dependency** | Geolocation integration feature.                                      |
+| **Setup** | Access the food posting form with geolocation integration enabled.         |
+| **Procedure** | [A01] Provide valid geolocation coordinates.                           |
+|              | [A02] Submit the form.                                                  |
+|              | [V01] Verify that the system accurately displays the location on the map. |
+| **Cleanup** | None                                                                     |
+
+### 7.27. FP.GI.02
+
+| TC_ID       | FP.GI.02                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To ensure the system handles errors gracefully when provided with invalid geolocation coordinates. |
+| **Requirements** | 3.3.2                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 15 Minutes                                                 |
+| **Dependency** | Geolocation integration feature                                       |
+| **Setup** | Access the food posting form with geolocation integration enabled.         |
+| **Procedure** | [A01] Enter invalid geolocation coordinates.                           |
+|              | [A02] Submit the form.                                                  |
+|              | [V01] Verify that the system provides appropriate feedback to the user regarding the error. |
+| **Cleanup** | None                                                                     |
+
+
+### 7.28. FP.EDH.01
+
+| TC_ID       | FP.EDH.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To ensure that the system accepts food postings with future expiration dates. |
+| **Requirements** | 3.3.3                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 15 minutes                                                 |
+| **Dependency** | Expiration date handling feature.                                     |
+| **Setup** | Access the food posting form.                                              |
+| **Procedure** | [A01] Enter a future expiration date for the food item.                |
+|              | [A02] Submit the form.                                                  |
+|              | [V01] Verify that the listing is accepted and displayed on the platform. |
+| **Cleanup** | None                                                                     |
+
+### 7.29. FP.EDH.02
+
+| TC_ID       | FP.EDH.02                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To verify that the system rejects food postings with expired expiration dates. |
+| **Requirements** | 3.3.3                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 15 minutes                                                 |
+| **Dependency** | Expiration date handling feature.                                     |
+| **Setup** | Access the food posting form.                                              |
+| **Procedure** | [A01] Enter an expired expiration date for the food item.              |
+|              | [A02] Submit the form.                                                  |
+|              | [V01] Verify that the system displays an error message indicating the expiration date has passed and rejects the posting. |
+| **Cleanup** | None                                                                     |
+
+
+### 7.30. FP.IU.01
+
+| TC_ID       | FP.IU.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To ensure that uploaded images of food items are displayed correctly in the listing. |
+| **Requirements** | 3.3.4                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 15 Minutes                                                 |
+| **Dependency** | Image upload feature, food item listing functionality.                |
+| **Setup** | Access the food posting form.                                              |
+| **Procedure** | [A01] Upload an image of the food item.                                |
+|              | [A02] Submit the form.                                                  |
+|              | [V01] Verify that the uploaded image is displayed correctly in the listing. |
+| **Cleanup** | None                                                                     |
+
+### 7.31. FP.IU.02
+
+| TC_ID       | FP.IU.02                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To test the compatibility of uploading images with various file formats and sizes. |
+| **Requirements** | 3.3.4                                                               |
+| **Priority** | Medium                                                                  |
+| **Estimated Time Needed** | 20 minutes                                                 |
+| **Dependency** | Image upload feature.                                                 |
+| **Setup** | Access the image upload functionality.                                     |
+| **Procedure** | [A01] Upload images of different file formats (e.g., JPEG, PNG).       |
+|              | [A02] Upload images of different sizes (small, medium, large).          |
+|              | [V01] Verify that all uploaded images are accepted and displayed correctly in the listing. |
+| **Cleanup** | None                                                                     |
+
+### 7.32. UF.FVA.01
+
+| TC_ID       | UF.FVA.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To ensure that updating a food post with blank required fields is rejected by the system. |
+| **Requirements** | 3.4.1                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 15 Minutes                                                 |
+| **Dependency** | Update food post feature with input validation.                       |
+| **Setup** | Access the food post update form.                                          |
+| **Procedure** | [A01] Leave all required fields blank in the update form.              |
+|              | [A02] Submit the form to update the food post.                          |
+|              | [V01] Verify that the system displays error messages indicating the required fields must be filled. |
+| **Cleanup** | None                                                                     |
+
+
+### 7.33. UF.FVA.02
+
+| TC_ID       | UF.FVA.02                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To ensure that the system prevents the entry of invalid characters (e.g., symbols) in the quantity field during an update. |
+| **Requirements** | 3.4.1                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 15 Minutes                                                 |
+| **Dependency** | Update food post feature with input validation.                       |
+| **Setup** | Access the food post update form.                                          |
+| **Procedure** | [A01] Enter symbols (e.g., !@#$%) in the quantity field during the update. |
+|              | [A02] Submit the form to update the food post.                          |
+|              | [V01] Verify that the system displays an error message indicating invalid input in the quantity field. |
+| **Cleanup** | None                                                                     |
+
+### 7.34. UF.FVA.03
+
+| TC_ID       | UF.FVA.03                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To verify that the system rejects updating a food post with a past expiration date. |
+| **Requirements** | 3.4.1                                                               |
+| **Priority** | Medium                                                                  |
+| **Estimated Time Needed** | 20 Minutes                                                 |
+| **Dependency** | Update food post feature with expiration date validation.             |
+| **Setup** | Access the food post update form.                                          |
+| **Procedure** | [A01] Set the expiration date of the food post to a past date.         |
+|              | [A02] Submit the form to update the food post.                          |
+|              | [V01] Verify that the system displays an error message indicating the expiration date must be in the future. |
+| **Cleanup** | None                                                                     |
+
+### 7.35. UF.QU.01
+
+| TC_ID       | UF.QU.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To verify that updating the quantity of a food item in a posted listing accurately reflects the changes. |
+| **Requirements** | 3.4.2                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 20 minutes                                                 |
+| **Dependency** | Quantity update feature in the update food post functionality.        |
+| **Setup** | Access the update form for a posted listing.                               |
+| **Procedure** | [A01] Change the quantity of the food item in the listing.             |
+|              | [A02] Submit the form to update the listing.                            |
+|              | [V01] Verify that the changes in quantity are accurately reflected in the updated listing. |
+| **Cleanup** | None                                                                     |
+
+### 7.36. UF.QU.02
+
+| TC_ID       | UF.QU.02                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To ensure that the system rejects the update when attempting to set the quantity to a negative value. |
+| **Requirements** | 3.4.2                                                               |
+| **Priority** | Medium                                                                  |
+| **Estimated Time Needed** | 15 Minutes                                                 |
+| **Dependency** | Quantity update feature validation.                                   |
+| **Setup** | Access the update form for a posted listing.                               |
+| **Procedure** | [A01] Attempt to update the quantity with a negative value.            |
+|              | [A02] Submit the form to update the listing.                            |
+|              | [V01] Verify that the system displays an error message indicating that the quantity cannot be negative. |
+| **Cleanup** | None                                                                     |
+
+### 7.37. UF.EDU.01
+
+| TC_ID       | UF.EDU.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To verify that modifying the expiration date of a food item in a posted listing correctly saves the updated date. |
+| **Requirements** | 3.4.3                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 20 minutes                                                 |
+| **Dependency** | Expiration date update feature in the update food post functionality. |
+| **Setup** | Access the update form for a posted listing.                               |
+| **Procedure** | [A01] Modify the expiration date of the food item in the listing.      |
+|              | [A02] Submit the form to update the listing.                            |
+|              | [V01] Verify that the updated expiration date is saved correctly in the listing details. |
+| **Cleanup** | None                                                                     |
+
+### 7.38. UF.EDU.02
+
+| TC_ID       | UF.EDU.02                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To verify that User A can rate User B with a valid rating, and the rating is successfully recorded. |
+| **Requirements** | 3.4.3                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 15 Minutes                                                 |
+| **Dependency** | Rating system functionality.                                          |
+| **Setup** | Access the rating functionality.                                           |
+| **Procedure** | [A01] User A rates User B with a valid rating (e.g., 4 out of 5 stars). |
+|              | [V01] Verify that the rating is successfully recorded for User B.       |
+| **Cleanup** | None                                                                     |
+
+### 7.39. RF.RS.02
+
+| TC_ID       | RF.RS.02                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To verify that User A can rate User B with a valid rating, and the rating is successfully recorded. |
+| **Requirements** | 3.5.1                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 15 Minutes                                                 |
+| **Dependency** | Rating system functionality.                                          |
+| **Setup** | Access the rating interface for User B.                                    |
+| **Procedure** | [A01] User A rates User B with a valid rating (e.g., 4 out of 5 stars). |
+|              | [V01] Verify that the rating is successfully recorded for User B.       |
+| **Cleanup** | None                                                                     |
+
+### 7.40. RF.CS.01
+
+| TC_ID       | RF.CS.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To verify that User A can submit a comment along with a rating for User B's profile, and the comment is accurately displayed. |
+| **Requirements** | 3.5.2                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 20 Minutes                                                 |
+| **Dependency** | Commenting system integration with rating feature.                    |
+| **Setup** | Access the rating and commenting interface for User B's profile.           |
+| **Procedure** | [A01] User A submits a comment along with a rating for User B's profile. |
+|              | [V01] Verify that the comment is displayed accurately alongside the rating on User B's profile. |
+| **Cleanup** | None                                                                     |
+
+### 7.41. RF.RD.01
+
+| TC_ID       | RF.RD.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To verify that User B can view their profile and see all received ratings accurately displayed, along with any associated comments. |
+| **Requirements** | 3.5.3                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 20 Minutes                                                 |
+| **Dependency** | Rating display integration with user profiles.                        |
+| **Setup** | Access User B's profile.                                                   |
+| **Procedure** | [A01] User B views their profile to check for displayed ratings and comments. |
+|              | [V01] Verify that all received ratings are accurately displayed, along with any associated comments. |
+| **Cleanup** | None                                                                     |
+
+### 7.42. FS.BAF.01
+
+| TC_ID       | FS.BAF.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To navigate to the food items section and verify that all available food items are listed with relevant details. |
+| **Requirements** | 3.6.1                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 15 Minutes                                                 |
+| **Dependency** | Food items listing feature.                                           |
+| **Setup** | Access the food items section.                                             |
+| **Procedure** | [A01] Navigate to the food items section.                              |
+|              | [V01] Verify that all available food items are listed with relevant details such as name, description, and availability status. |
+| **Cleanup** | None                                                                     |
+
+### 7.43. FS.FSO.01
+
+| TC_ID       | FS.FSO.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To apply filters based on food type, quantity, location, and dietary preferences and verify that the displayed food items match the selected criteria. |
+| **Requirements** | 3.6.2                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 25 minutes                                                 |
+| **Dependency** | Filtering and sorting feature in the food items section.              |
+| **Setup** | Access the food items section with a variety of items.                     |
+| **Procedure** | [A01] Apply filters based on food type, quantity, location, and dietary preferences. |
+|              | [V01] Verify that only food items matching the selected criteria are displayed. |
+| **Cleanup** | None                                                                     |
+
+### 7.44. FS.FSO.02
+
+| TC_ID       | FS.FSO.02                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To test sorting options such as alphabetical order, quantity, and expiration date, and ensure that the food items are sorted correctly. |
+| **Requirements** | 3.6.2                                                               |
+| **Priority** | Medium                                                                  |
+| **Estimated Time Needed** | 20 Minutes                                                 |
+| **Dependency** | Geolocation integration feature.                                      |
+| **Setup** | Access the food items section with a variety of items.                     |
+| **Procedure** | [A01] Apply sorting options such as alphabetical order, quantity, and expiration date. |
+|              | [V01] Verify that the food items are sorted correctly according to the selected criteria. |
+| **Cleanup** | None                                                                     |
+
+### 7.45. FS.VFD.01
+
+| TC_ID       | FS.VFD.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To click on a food item and view its details, verifying that all relevant information, including description, quantity, expiration date, and donor information, is displayed accurately. |
+| **Requirements** | 3.6.3                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 15 Minutes                                                 |
+| **Dependency** | Food item details display feature.                                    |
+| **Setup** | Navigate to the food items section with available items.                   |
+| **Procedure** | [A01] Click on a food item to view its details.                        |
+|              | [V01] Verify that the description, quantity, expiration date, and donor information are displayed accurately. |
+| **Cleanup** | None                                                                     |
+
+### 7.46. FS.VFD.02
+
+| TC_ID       | FS.VFD.02                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To test the display of additional details such as food safety guidelines or handling instructions and ensure that it provides necessary information for users. |
+| **Requirements** | 3.6.3                                                               |
+| **Priority** | Medium                                                                  |
+| **Estimated Time Needed** | 20 Minutes                                                 |
+| **Dependency** | Food item details display feature.                                    |
+| **Setup** | Navigate to the food items section with available items.                   |
+| **Procedure** | [A01] Click on a food item to view its details.                        |
+|              | [A02] Check for additional details such as food safety guidelines or handling instructions. |
+|              | [V01] Verify that the necessary information is provided to users.       |
+| **Cleanup** | None                                                                     |
+
+### 7.47. PF.BAFI.01
+
+| TC_ID       | PF.BAFI.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To navigate to the food items section and verify that all available food items for purchase are listed with relevant details. |
+| **Requirements** | 3.7.1                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 15 Minutes                                                 |
+| **Dependency** | Food items browsing feature.                                          |
+| **Setup** | Access the food items section.                                             |
+| **Procedure** | [A01] Navigate to the food items section.                              |
+|              | [V01] Verify that all available food items for purchase are listed with relevant details. |
+| **Cleanup** | None                                                                     |
+
+### 7.48. PF.AIC.01
+
+| TC_ID       | PF.AIC.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To select a food item and add it to the cart, then verify that the item is successfully added and reflected in the cart. |
+| **Requirements** | 3.7.2                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 10 minutes                                                 |
+| **Dependency** | Cart functionality, food item selection.                              |
+| **Setup** | Access the food items section.                                             |
+| **Procedure** | [A01] Select a food item.                                              |
+|              | [A02] Add the selected item to the cart.                                |
+|              | [V01] Verify that the item is added to the cart and reflected accurately. |
+| **Cleanup** | None                                                                     |
+
+
+### 7.49. PF.AIC.02
+
+| TC_ID       | PF.AIC.02                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To test adding multiple food items to the cart and ensure that all items are correctly displayed with their respective quantities. |
+| **Requirements** | 3.7.2                                                               |
+| **Priority** | Medium                                                                  |
+| **Estimated Time Needed** | 15 Minutes                                                 |
+| **Dependency** | Cart functionality, food item selection.                              |
+| **Setup** | Access the food items section.                                             |
+| **Procedure** | [A01] Select multiple food items.                                      |
+|              | [A02] Add the selected items to the cart.                               |
+|              | [V01] Verify that all selected items are added to the cart with their respective quantities accurately. |
+| **Cleanup** | None                                                                     |
+
+### 7.50. PF.VCE.01
+
+| TC_ID       | PF.VCE.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To navigate to the cart page, verify that all items added to the cart are displayed, and test the functionality to remove items or change quantities. |
+| **Requirements** | 3.7.3                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 15 Minutes                                                 |
+| **Dependency** | Cart functionality, item removal, quantity editing.                   |
+| **Setup** | Add items to the cart.                                                     |
+| **Procedure** | [A01] Navigate to the cart page.                                       |
+|              | [A02] Verify that all added items are displayed in the cart.            |
+|              | [A03] Test the functionality to remove items from the cart.             |
+|              | [A04] Test the functionality to change the quantity of items.           |
+|              | [V01] Verify that the cart updates accurately and reflects the changes in item quantities and presence. |
+| **Cleanup** | None                                                                     |
+
+
+### 7.51. PF.VCE.02
+
+| TC_ID       | PF.VCE.02                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To edit the quantity of items in the cart and ensure that the total amount is updated accordingly. |
+| **Requirements** | 3.7.3                                                               |
+| **Priority** | Medium                                                                  |
+| **Estimated Time Needed** | 10 minutes                                                 |
+| **Dependency** | Cart functionality, quantity editing.                                 |
+| **Setup** | Add items to the cart.                                                     |
+| **Procedure** | [A01] Navigate to the cart page.                                       |
+|              | [A02] Edit the quantity of one or more items in the cart.               |
+|              | [V01] Verify that the total amount is updated to reflect the changes in quantity. |
+| **Cleanup** | None                                                                     |
+
+### 7.52. PF.CHP.01
+
+| TC_ID       | PF.CHP.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To proceed to checkout from the cart page, enter valid delivery details, and verify that the checkout process completes successfully. |
+| **Requirements** | 3.7.4                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 20 Minutes                                                 |
+| **Dependency** | Cart functionality, checkout process.                                 |
+| **Setup** | Add items to the cart.                                                     |
+| **Procedure** | [A01] Navigate to the cart page.                                       |
+|              | [A02] Proceed to checkout.                                              |
+|              | [A03] Enter valid delivery details (e.g., address, contact information). |
+|              | [A04] Complete the checkout process.                                    |
+|              | [V01] Verify that the checkout process completes successfully and the order is confirmed. |
+| **Cleanup** | None                                                                     |
+
+### 7.53. PF.CHP.02
+
+| TC_ID       | PF.CHP.02                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To test the checkout process with invalid or incomplete delivery details and verify that appropriate error messages are displayed, prompting the user to correct the information. |
+| **Requirements** | 3.7.4                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 15 Minutes                                                 |
+| **Dependency** | Cart functionality, checkout process.                                 |
+| **Setup** | Add items to the cart.                                                     |
+| **Procedure** | [A01] Navigate to the cart page.                                       |
+|              | [A02] Proceed to checkout.                                              |
+|              | [A03] Enter invalid or incomplete delivery details.                     |
+|              | [A04] Attempt to complete the checkout process.                         |
+|              | [V01] Verify that appropriate error messages are displayed, prompting the user to correct the information. |
+| **Cleanup** | None                                                                     |
+
+### 7.54. PF.OC.01
+
+| TC_ID       | PF.OC.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To verify that an order confirmation message or email is received after completing the checkout process, containing details of the purchased items and delivery information. |
+| **Requirements** | 3.7.5                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 10 Minutes                                                 |
+| **Dependency** | Checkout process, email notification system.                          |
+| **Setup** | Successfully complete the checkout process.                                |
+| **Procedure** | [A01] Complete the checkout process by providing valid delivery details. |
+|              | [A02] Wait for the confirmation message or email to be received.        |
+|              | [V01] Verify that an order confirmation message or email is received containing accurate details of the purchased items and delivery information. |
+| **Cleanup** | None                                                                     |
+
+### 7.55. PF.OHT.01
+
+| TC_ID       | PF.OHT.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To verify that the order history section lists all past orders with relevant details such as order date, items purchased, and status. |
+| **Requirements** | 3.7.6                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 10 minutes                                                 |
+| **Dependency** | Order history feature, database.                                      |
+| **Setup** | Navigate to the order history section.                                     |
+| **Procedure** | [A01] Navigate to the order history section.                           |
+|              | [V01] Verify that all past orders are listed with relevant details such as order date, items purchased, and status. |
+| **Cleanup** | None                                                                     |
+
+### 7.56. PF.OHT.02
+
+| TC_ID       | PF.OHT.02                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | To test the order tracking feature by selecting a past order and verifying that the status is updated accurately. |
+| **Requirements** | 3.7.6                                                               |
+| **Priority** | Medium                                                                  |
+| **Estimated Time Needed** | 10 Minutes                                                 |
+| **Dependency** | Order tracking feature, database.                                     |
+| **Setup** | Access the order tracking feature in the order history section.            |
+| **Procedure** | [A01] Select a past order from the order history.                      |
+|              | [A02] Check the order status.                                           |
+|              | [V01] Verify that the status displayed is accurate and corresponds to the current status of the order (e.g., "Processing," "Shipped," "Delivered"). |
+| **Cleanup** | None                                                                     |
+
+
+### 7.57. RC.REC.01
+
+| TC_ID       | RC.REC.01                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | Verify that the user can input allergy warning, food provider, description, price, and quantity. |
+| **Requirements** | 3.8.1                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 5 Minutes                                                  |
+| **Dependency** | User input form components.                                           |
+| **Setup** | Access the recommendation system form and locate the relevant input fields. |
+| **Procedure** | [A01] Enter valid values into the fields for allergy warning, food provider, description, price, and quantity. |
+|              | [A02] Check that the input values are correctly displayed in the form.  |
+|              | [V01] Ensure that the input values are properly saved and that there are no errors or missing information in the form fields. |
+| **Cleanup** | None                                                                     |
+
+### 7.58. RC.REC.02
+
+| TC_ID       | RC.REC.02                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | Verify that clicking the "RECOMMENDED FOR YOU" button sends a request to the Flask-server and retrieves recommendations. |
+| **Requirements** | 3.8.1                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 10 Minutes                                                 |
+| **Dependency** | User input form components.                                           |
+| **Setup** | Ensure the recommendation form is filled out with valid data. The network and Flask-server should be accessible. |
+| **Procedure** | [A01] Click the "RECOMMENDED FOR YOU" button.                          |
+|              | [A02] Monitor the network request to ensure it is sent to the correct API endpoint. |
+|              | [V02] Check that the recommendations are displayed on the screen after the Flask-Server response is received. |
+| **Cleanup** | None                                                                     |
+
+### 7.59. RC.REC.03
+
+| TC_ID       | RC.REC.03                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | Verify that the recommendations are correctly parsed and displayed with all details including title, allergy warning, date, description, expiry, food type, photos, price, and quantity. |
+| **Requirements** | 3.8.1                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 15 Minutes                                                 |
+| **Dependency** | Flask-server response structure, recommendation display components.   |
+| **Setup** | Ensure the system has valid recommendation data available through the Flask-Server. |
+| **Procedure** | [A01] Send a request to the Flask-server to fetch recommendations.     |
+|              | [A02] Ensure that the Flask-server response is correctly received.      |
+|              | [A03] Verify that the data is parsed and mapped to the display components. |
+|              | [V01] Confirm that each recommendation item is displayed with all details: title, allergy warning, date, description, expiry, food type, photos, price, and quantity. |
+|              | [V02] Check the visual and functional correctness of each detail displayed (e.g., photos are loaded, text fields are accurate). |
+| **Cleanup** | None                                                                     |
+
+
+### 7.60. RC.REC.04
+
+| TC_ID       | RC.REC.04                                                                 |
+|-------------|---------------------------------------------------------------------------|
+| **Purpose** | Verify that the "Buy" button navigates the user to the "Buy" screen with the correct parameters. |
+| **Requirements** | 3.8.1                                                               |
+| **Priority** | Medium                                                                  |
+| **Estimated Time Needed** | 10 Minutes                                                 |
+| **Dependency** | Navigation component, "Buy" screen, recommendation data.              |
+| **Setup** | Ensure there are recommendations displayed with the "Buy" button available for each item. |
+| **Procedure** | [A01] Click the "Buy" button on a recommendation item.                 |
+|              | [A02] Observe the navigation event triggered by the button click.       |
+|              | [A03] Inspect the parameters passed to the "Buy" screen.                |
+|              | [V01] Confirm that the user is navigated to the "Buy" screen.           |
+|              | [V02] Verify that the parameters (e.g., postId, storeName, storeAddress) are correct and match the selected recommendation item. |
+| **Cleanup** | None                                                                     |
