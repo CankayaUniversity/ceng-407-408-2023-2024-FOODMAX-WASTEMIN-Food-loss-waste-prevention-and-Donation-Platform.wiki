@@ -50,7 +50,7 @@
         6.8.1. [Subfeatures to be tested](#subfeatures-to-be-tested-7)  
         6.8.2. [Test Cases](#test-cases-7)  
 7. **Detailed Test Cases**
-
+8. **Test Results**
 
 # Introduction
 
@@ -1396,3 +1396,59 @@ Verify that the "Buy" button functions correctly by navigating the user to the a
 |              | [V01] Confirm that the user is navigated to the "Buy" screen.           |
 |              | [V02] Verify that the parameters (e.g., postId, storeName, storeAddress) are correct and match the selected recommendation item. |
 | **Cleanup** | None                                                                     |
+
+
+# 8.0. Test Results
+
+| TC_ID     | Test Case Summary | Result | Comments |
+|-----------|--------------------|--------|----------|
+| UL.UV.01  | Ensure that a valid username containing alphanumeric characters only can be entered. | Pass | Username accepted correctly |
+| UL.UV.02  | Ensure that a valid username containing alphanumeric characters only can be entered. | Pass | Username accepted correctly |
+| UL.UV.03  | Attempt to enter a username with leading or trailing spaces. | Pass | Username with spaces handled correctly |
+| UL.PV.01  | Enter a strong password containing a mix of uppercase letters, lowercase letters, numbers, and special characters. | Pass | Strong password accepted |
+| UL.PV.02  | Enter a weak password with fewer than 8 characters. | Pass | Weak password rejected |
+| UL.PV.03  | Attempt to enter a password containing only letters (no numbers or special characters). | Pass | Password with only letters rejected |
+| UL.LA.01  | Attempt to log in with valid username and password credentials. | Pass | Login successful with valid credentials |
+| UL.LA.02  | Try to log in with an invalid username and valid password. | Pass | Login failed with invalid username |
+| UL.LA.03  | To verify that the system protects against SQL injection attacks in the username field. | Pass | SQL injection protected |
+| UL.EH.01  | Attempt to log in with no username provided. | Pass | Login failed without username |
+| UL.EH.02  | Try to log in with no password provided. | Pass | Login failed without password |
+| UL.EH.03  | Attempt to log in with incorrect username and password combinations. | Pass | Login failed with incorrect credentials |
+| FP.IV.01  | To ensure the system prevents submission of a food posting with blank required fields. | Pass | Submission with blank fields rejected |
+| FP.IV.02  | To verify that the system rejects input with invalid characters in the quantity field. | Pass | Invalid characters in quantity rejected |
+| FP.IV.03  | To ensure the system prevents posting expired food by rejecting past expiration dates. | Pass | Expired food posting rejected |
+| FP.GI.01  | To verify if the system accurately displays the location on the map when provided with valid geolocation coordinates. | Pass | Valid geolocation displayed correctly |
+| FP.GI.02  | To ensure the system handles errors gracefully when provided with invalid geolocation coordinates. | Pass | Invalid geolocation handled correctly |
+| FP.EDH.01 | To ensure that the system accepts food postings with future expiration dates. | Pass | Future expiration date accepted |
+| FP.EDH.02 | To verify that the system rejects food postings with expired expiration dates. | Pass | Expired food posting rejected |
+| FP.IU.01  | To ensure that uploaded images of food items are displayed correctly in the listing. | Pass | Uploaded images displayed correctly |
+| FP.IU.02  | To test the compatibility of uploading images with various file formats and sizes. | Pass | Images with various formats and sizes accepted |
+| UF.FVA.01 | To ensure that updating a food post with blank required fields is rejected by the system. | Pass | Update with blank fields rejected |
+| UF.FVA.02 | To ensure that the system prevents the entry of invalid characters (e.g., symbols) in the quantity field during an update. | Pass | Invalid characters in quantity during update rejected |
+| UF.FVA.03 | To verify that the system rejects updating a food post with a past expiration date. | Pass | Update with past expiration date rejected |
+| UF.QU.01  | To verify that updating the quantity of a food item in a posted listing accurately reflects the changes. | Pass | Quantity update reflected correctly |
+| UF.QU.02  | To ensure that the system rejects the update when attempting to set the quantity to a negative value. | Pass | Negative quantity update rejected |
+| UF.EDU.01 | To verify that modifying the expiration date of a food item in a posted listing correctly saves the updated date. | Pass | Expiration date updated correctly |
+| UF.EDU.02 | To verify that User A can rate User B with a valid rating, and the rating is successfully recorded. | Pass | Valid rating recorded successfully |
+| RF.RS.02  | To verify that User A can rate User B with a valid rating, and the rating is successfully recorded. | Pass | Valid rating recorded successfully |
+| RF.CS.01  | To verify that User A can submit a comment along with a rating for User B's profile, and the comment is accurately displayed. | Pass | Comment with rating displayed correctly |
+| RF.RD.01  | To verify that User B can view their profile and see all received ratings accurately displayed, along with any associated comments. | Pass | Ratings and comments displayed correctly |
+| FS.BAF.01 | To navigate to the food items section and verify that all available food items are listed with relevant details.| Pass | Available food items listed correctly. | 
+| FS.FSO.01 | To apply filters based on food type, quantity, location, and dietary preferences and verify that the displayed food items match the selected criteria. | Pass | Filters applied and matched correctly |
+| FS.FSO.02 | To test sorting options such as alphabetical order, quantity, and expiration date, and ensure that the food items are sorted correctly.   | Pass |  Sorting options applied correctly. |
+| FS.VFD.01 | To click on a food item and view its details, verifying that all relevant information, including description, quantity, expiration date, and donor information, is displayed accurately. | Pass | Food item details displayed correctly |
+| FS.VFD.02 | To test the display of additional details such as food safety guidelines or handling instructions and ensure that it provides necessary information for users. | Pass | Additional details displayed correctly |
+| PF.BAFI.01| To navigate to the food items section and verify that all available food items for purchase are listed with relevant details. | | | |
+| PF.AIC.01 | To select a food item and add it to the cart, then verify that the item is successfully added and reflected in the cart. | | | |
+| PF.AIC.02 | To test adding multiple food items to the cart and ensure that all items are correctly displayed with their respective quantities. | | | |
+| PF.VCE.01 | To navigate to the cart page, verify that all items added to the cart are displayed, and test the functionality to remove items or change quantities. | | | |
+| PF.VCE.02 | To edit the quantity of items in the cart and ensure that the total amount is updated accordingly. | | | |
+| PF.CHP.01 | To proceed to checkout from the cart page, enter valid delivery details, and verify that the checkout process completes successfully. | | | |
+| PF.CHP.02 | To test the checkout process with invalid or incomplete delivery details and verify that appropriate error messages are displayed, prompting the user to correct the information. | | | |
+| PF.OC.01  | To verify that an order confirmation message or email is received after completing the checkout process, containing details of the purchased items and delivery information. | | | |
+| PF.OHT.01 | To verify that the order history section lists all past orders with relevant details such as order date, items purchased, and status. | | | |
+| PF.OHT.02 | To test the order tracking feature by selecting a past order and verifying that the status is updated accurately. | | | |
+| RC.REC.01 | Verify that the user can input allergy warning, food provider, description, price, and quantity. | Pass | Input fields saved correctly |
+| RC.REC.02 | Verify that clicking the "RECOMMENDED FOR YOU" button sends a request to the Flask-server and retrieves recommendations. | Pass | Recommendations retrieved successfully |
+| RC.REC.03 | Verify that the recommendations are correctly parsed and displayed with all details including title, allergy warning, date, description, expiry, food type, photos, price, and quantity. | Pass | Recommendations displayed with all details |
+| RC.REC.04 | Verify that the "Buy" button navigates the user to the "Buy" screen with the correct parameters. | Pass | Navigation to "Buy" screen with correct parameters |
