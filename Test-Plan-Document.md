@@ -504,3 +504,192 @@ Verify that the "Buy" button functions correctly by navigating the user to the a
 | RC.REC.03  | 3.8.1        | H        | Verify that the recommendations are correctly parsed and displayed with all details including title, allergy warning, date, description, expiry, food type, photos, price, and quantity. |
 | RC.REC.04  | 3.8.1        | M        | Verify that the "Buy" button navigates the user to the "Buy" screen with the correct parameters. |
 
+## 7. Detailed Test Cases
+
+### 7.1. UR.FV.01
+
+| TC_ID       | UR.FV.01                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | To verify that the registration form does not submit if mandatory fields are left empty. |
+| **Requirements** | 3.1.1                                                               |
+| **Priority** | High.                                                                   |
+| **Estimated Time Needed** | 5 Minutes                                                 |
+| **Dependency** | None                                                                  |
+| **Setup** | Navigate to the registration page.                                         |
+| **Procedure** | [A01] Leave all mandatory fields (e.g., email, password) empty.        |
+|              | [A02] Verify that the registration form does not submit.                |
+| **Cleanup** | Refresh the registration page.                                           |
+
+### 7.2. UR.FV.02
+
+| TC_ID       | UR.FV.02                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | To validate the email field format during registration.                  |
+| **Requirements** | 3.1.1                                                               |
+| **Priority** | High.                                                                   |
+| **Estimated Time Needed** | 3 Minutes                                                 |
+| **Dependency** | None                                                                  |
+| **Setup** | Navigate to the registration page.                                         |
+| **Procedure** | [A01] Enter an invalid email address format (e.g., missing '@' symbol) in the email field. |
+|              | [A02] Verify that an error message is displayed indicating an invalid email format. |
+| **Cleanup** | Refresh the registration page.                                           |
+
+### 7.3. UR.FV.03
+
+| TC_ID       | UR.FV.03                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | To verify that registration fails when attempting to register with an email address that already exists in the system. |
+| **Requirements** | 3.1.1                                                               |
+| **Priority** | High.                                                                   |
+| **Estimated Time Needed** | 5 Minutes                                                 |
+| **Dependency** | A registered email address in the system.                              |
+| **Setup** | Navigate to the registration page.                                         |
+| **Procedure** | [A01] Enter an email address that is already registered in the system.  |
+|              | [A02] Fill in other required fields.                                     |
+|              | [A03] Attempt to submit the registration form.                           |
+|              | [V01] Verify that an error message is displayed indicating that the email address is already in use. |
+| **Cleanup** | Delete the newly created user account if registration succeeds erroneously. |
+
+### 7.4. UR.FV.04
+
+| TC_ID       | UR.FV.04                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | To verify that the password and confirm password fields must match during registration. |
+| **Requirements** | 3.1.1                                                               |
+| **Priority** | High.                                                                   |
+| **Estimated Time Needed** | 3 Minutes                                                 |
+| **Dependency** | None                                                                  |
+| **Setup** | Navigate to the registration page.                                         |
+| **Procedure** | [A01] Enter a password in the password field.                           |
+|              | [A02] Enter a different value in the confirm password field.             |
+|              | [V01] Verify that an error message is displayed indicating password mismatch. |
+| **Cleanup** | None                                                                     |
+
+### 7.5. UR.FV.05
+
+| TC_ID       | UR.FV.05                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | To verify that the terms and conditions must be accepted during registration. |
+| **Requirements** | 3.1.1                                                               |
+| **Priority** | Medium                                                                  |
+| **Estimated Time Needed** | 3 Minutes                                                 |
+| **Dependency** | None                                                                  |
+| **Setup** | Navigate to the registration page.                                         |
+| **Procedure** | [A01] Fill in all required fields, except for accepting the terms and conditions. |
+|              | [V01] Verify that an error message is displayed indicating the need to accept the terms and conditions. |
+| **Cleanup** | None                                                                     |
+
+### 7.6. UR.FV.06
+
+| TC_ID       | UR.FV.06                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | To verify that special characters in name and other fields are handled appropriately during registration. |
+| **Requirements** | 3.1.1                                                               |
+| **Priority** | Low                                                                     |
+| **Estimated Time Needed** | 5 Minutes                                                 |
+| **Dependency** | Navigate to the registration page.                                    |
+| **Setup** | An admin user should be created.                                           |
+| **Procedure** | [A01] Enter special characters (e.g., !@#$%) in the name and other fields. |
+|              | [A02] Fill in other required fields.                                    |
+|              | [V01] Verify that an error message is displayed indicating invalid characters. |
+| **Cleanup** | None                                                                     |
+
+
+### 7.7. UR.EAV.01
+
+| TC_ID       | UR.EAV.01                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | Verify that the email field rejects email addresses without the '@' symbol. |
+| **Requirements** | 3.1.2                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 3 Minutes                                                  |
+| **Dependency** | None                                                                   |
+| **Setup** | Navigate to the registration page.                                         |
+| **Procedure** | [A01] Enter an email address without the '@' symbol.                   |
+|              | [V01] Verify that an error message is displayed indicating the absence of the '@' symbol. |
+| **Cleanup** | None                                                                     |
+
+### 7.8. UR.EAV.02
+
+| TC_ID       | UR.EAV.02                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | Ensure that the email field requires a valid domain name (e.g., '.com', '.org'). |
+| **Requirements** | 3.1.2                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 3 Minutes                                                  |
+| **Dependency** | None                                                                   |
+| **Setup** | Navigate to the registration page.                                         |
+| **Procedure** | [A01] Enter an email address without a valid domain name.              |
+|              | [V01] Verify that an error message is displayed indicating the absence of a valid domain name. |
+| **Cleanup** | None                  
+
+### 7.9. UR.EAV.03
+
+| TC_ID       | UR.EAV.03                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | Check that the email field rejects email addresses with invalid characters (e.g., spaces). |
+| **Requirements** | 3.1.2                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 3 Minutes                                                  |
+| **Dependency** | None                                                                   |
+| **Setup** | Navigate to the registration page.                                         |
+| **Procedure** | [A01] Enter an email address with invalid characters (e.g., spaces).   |
+|              | [V01] Verify that an error message is displayed indicating the presence of invalid characters. |
+| **Cleanup** | None                                                                     |
+
+### 7.10. UR.EAV.04
+
+| TC_ID       | UR.EAV.04                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | To verify that the system handles passwords with repeating characters or patterns appropriately. |
+| **Requirements** | 3.1.2                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 5 Minutes                                                  |
+| **Dependency** | Existing user with the same email address in the system.              |
+| **Setup** | Navigate to the registration page.                                         |
+| **Procedure** | [A01] Enter an email address that is already registered in the system. |
+|              | [V01] Verify that an error message is displayed indicating that the email address is already in use. |
+| **Cleanup** | None                                                                     |
+                                                   
+
+### 7.11. UL.UV.01
+
+| TC_ID       | UL.UV.01                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | Ensure that a valid username containing alphanumeric characters only can be entered. |
+| **Requirements** | 3.2.1                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 5 Minutes                                                  |
+| **Dependency** | Username field on the login page.                                     |
+| **Setup** | Navigate to the login page.                                                |
+| **Procedure** | [A01] Enter a valid username containing only alphanumeric characters.  |
+|              | [V01] Verify that the username is accepted without any errors.          |
+| **Cleanup** | None                                                                     |
+
+### 7.12. UL.UV.02
+
+| TC_ID       | UL.UV.02                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | Ensure that a valid username containing alphanumeric characters only can be entered. |
+| **Requirements** | 3.2.1                                                               |
+| **Priority** | High                                                                    |
+| **Estimated Time Needed** | 5 Minutes                                                  |
+| **Dependency** | Username field on the login page.                                     |
+| **Setup** | Navigate to the login page.                                                |
+| **Procedure** | [A01] Enter a valid username containing only alphanumeric characters.  |
+|              | [V01] Verify that the username is accepted without any errors.          |
+| **Cleanup** | None                                                                     |
+
+### 7.13. UL.UV.03
+
+| TC_ID       | UL.UV.03                                                                 |
+|-------------|--------------------------------------------------------------------------|
+| **Purpose** | Attempt to enter a username with leading or trailing spaces.             |
+| **Requirements** | 3.2.1                                                               |
+| **Priority** | Medium                                                                  |
+| **Estimated Time Needed** | 5 Minutes                                                  |
+| **Dependency** | Username field on the login page.                                     |
+| **Setup** | Navigate to the login page.                                                |
+| **Procedure** | [A01] Enter a username with leading or trailing spaces.                |
+|              | [V01] Verify that the username field trims the spaces and accepts the input without errors. |
+| **Cleanup** | None                                                                     |
