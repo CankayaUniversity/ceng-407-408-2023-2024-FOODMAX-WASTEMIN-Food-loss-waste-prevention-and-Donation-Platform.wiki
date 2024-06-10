@@ -1,0 +1,1 @@
+* [CENG 408 Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/110233716/c2b78d61-46b2-4364-89e1-0189c960525b)
