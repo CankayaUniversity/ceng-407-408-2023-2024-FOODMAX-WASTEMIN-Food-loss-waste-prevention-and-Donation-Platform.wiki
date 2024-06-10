@@ -1438,16 +1438,16 @@ Verify that the "Buy" button functions correctly by navigating the user to the a
 | FS.FSO.02 | To test sorting options such as alphabetical order, quantity, and expiration date, and ensure that the food items are sorted correctly.   | Pass |  Sorting options applied correctly. |
 | FS.VFD.01 | To click on a food item and view its details, verifying that all relevant information, including description, quantity, expiration date, and donor information, is displayed accurately. | Pass | Food item details displayed correctly |
 | FS.VFD.02 | To test the display of additional details such as food safety guidelines or handling instructions and ensure that it provides necessary information for users. | Pass | Additional details displayed correctly |
-| PF.BAFI.01| To navigate to the food items section and verify that all available food items for purchase are listed with relevant details. | | | |
-| PF.AIC.01 | To select a food item and add it to the cart, then verify that the item is successfully added and reflected in the cart. | | | |
-| PF.AIC.02 | To test adding multiple food items to the cart and ensure that all items are correctly displayed with their respective quantities. | | | |
-| PF.VCE.01 | To navigate to the cart page, verify that all items added to the cart are displayed, and test the functionality to remove items or change quantities. | | | |
-| PF.VCE.02 | To edit the quantity of items in the cart and ensure that the total amount is updated accordingly. | | | |
-| PF.CHP.01 | To proceed to checkout from the cart page, enter valid delivery details, and verify that the checkout process completes successfully. | | | |
-| PF.CHP.02 | To test the checkout process with invalid or incomplete delivery details and verify that appropriate error messages are displayed, prompting the user to correct the information. | | | |
-| PF.OC.01  | To verify that an order confirmation message or email is received after completing the checkout process, containing details of the purchased items and delivery information. | | | |
-| PF.OHT.01 | To verify that the order history section lists all past orders with relevant details such as order date, items purchased, and status. | | | |
-| PF.OHT.02 | To test the order tracking feature by selecting a past order and verifying that the status is updated accurately. | | | |
+| PF.BAFI.01| To navigate to the food items section and verify that all available food items for purchase are listed with relevant details. | fail | | |
+| PF.AIC.01 | To select a food item and add it to the cart, then verify that the item is successfully added and reflected in the cart. | fail  | | |
+| PF.AIC.02 | To test adding multiple food items to the cart and ensure that all items are correctly displayed with their respective quantities. | fail | | |
+| PF.VCE.01 | To navigate to the cart page, verify that all items added to the cart are displayed, and test the functionality to remove items or change quantities. | fail | | |
+| PF.VCE.02 | To edit the quantity of items in the cart and ensure that the total amount is updated accordingly. | fail | | |
+| PF.CHP.01 | To proceed to checkout from the cart page, enter valid delivery details, and verify that the checkout process completes successfully. | fail | | |
+| PF.CHP.02 | To test the checkout process with invalid or incomplete delivery details and verify that appropriate error messages are displayed, prompting the user to correct the information. | fail | | |
+| PF.OC.01  | To verify that an order confirmation message or email is received after completing the checkout process, containing details of the purchased items and delivery information. | fail | | |
+| PF.OHT.01 | To verify that the order history section lists all past orders with relevant details such as order date, items purchased, and status. | fail | | |
+| PF.OHT.02 | To test the order tracking feature by selecting a past order and verifying that the status is updated accurately. | fail | | |
 | RC.REC.01 | Verify that the user can input allergy warning, food provider, description, price, and quantity. | Pass | Input fields saved correctly |
 | RC.REC.02 | Verify that clicking the "RECOMMENDED FOR YOU" button sends a request to the Flask-server and retrieves recommendations. | Pass | Recommendations retrieved successfully |
 | RC.REC.03 | Verify that the recommendations are correctly parsed and displayed with all details including title, allergy warning, date, description, expiry, food type, photos, price, and quantity. | Pass | Recommendations displayed with all details |
