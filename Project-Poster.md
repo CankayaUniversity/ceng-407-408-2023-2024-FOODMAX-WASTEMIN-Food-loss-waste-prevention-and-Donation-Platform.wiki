@@ -1,1 +1,3 @@
-* [CENG 408 Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-FOODMAX-WASTEMIN-Food-loss-waste-prevention-and-Donation-Platform/assets/110233716/c2b78d61-46b2-4364-89e1-0189c960525b)
+⬇️ You can access the Project Poster PDF Folder via this link
+
+* [CENG 408 Project Poster](https://github.com/user-attachments/files/15795050/Nourish_Me.Poster.1.pdf)
